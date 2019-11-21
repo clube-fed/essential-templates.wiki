@@ -4,6 +4,8 @@
 **Mobile:** The mobile header should always look the same, regardless of which desktop version they have chosen (per Design Team). For this reason, there is a dedicated `header-mobile.scss` file in the layout folder.
 
 **Resource links:** [Bootstrap 4.3 Navbar](https://getbootstrap.com/docs/4.3/components/navbar/)
+
+**Jump to:** [Header 1](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-1) , [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-2) , [Header 3](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-3) , [Header 4](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-4) , [Header 5](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-5)
 ***
 
 ### Header 1:
