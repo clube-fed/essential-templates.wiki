@@ -1,0 +1,122 @@
+## Overview:
+
+
+**Jump to:** [Login 1](https://github.com/clube-fed/essential-templates-2020/wiki/Logins#login-1) , [Login 2](https://github.com/clube-fed/essential-templates-2020/wiki/Logins#login-2) , [Login 3](https://github.com/clube-fed/essential-templates-2020/wiki/Logins#login-3)
+***
+
+### Login 1:
+![Login v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/login-1.jpg)
+
+*Version-specific HTML:*
+```html
+<div id="login-bg" class="login opt1">
+<div class="login-bg-img">[MINIPAGE PLUGIN HERE]</div>
+<div class="login-wrap">
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://clubessential.s3.amazonaws.com/sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
+<div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
+<div class="login-inputs">[LOGIN PLUGIN HERE]</div>
+</div>
+</div>
+```
+*Login Plugin - **Login View** HTML:*
+```html
+<div id="login_error">##ERRORMESSAGE##</div>
+<div class="login-inputs_fields" id="username">Username:</div>
+<div class="login-inputs_box" id="un_box">##USERNAMETEXTBOX##</div>
+<div class="login-inputs_fields" id="password">Password:</div>
+<div class="login-inputs_box" id="pw_box">##PASSWORDTEXTBOX##</div>
+<div class="login-inputs_link">##LOGINLINK##</div>
+<div class="login-inputs_cookie">##COOKIEMSG##</div>
+<div class="login-inputs_forgotPassword">##FORGOTPASSWORD##</div>
+```
+*Login Plugin - **Logged In View** HTML:*
+```html
+<div class="logged-in">
+<div>You are logged in as:</div>
+<div><strong>##MEMNAME##</strong><br>
+##LOGOUT##</div>
+<div>##REENTERSITE##</div>
+</div>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=17&ssid=100060&vnf=1)
+***
+### Login 2:
+![Login v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/login-2.jpg)
+
+*Version-specific HTML:*
+```html
+<div id="login-bg" class="login opt2">
+<div class="login-left">
+<div class="login-wrap">
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://clubessential.s3.amazonaws.com/sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
+<div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
+<div class="login-inputs">[LOGIN PLUGIN HERE]</div>
+</div>
+</div>
+<div class="login-right">
+<div class="login-bg-img">[MINIPAGE PLUGIN HERE]</div>
+</div>
+</div>
+```
+*Login Plugin - **Login View** HTML:*
+```html
+<div id="login_error">##ERRORMESSAGE##</div>
+<div class="login-inputs_fields" id="username">Username:</div>
+<div class="login-inputs_box" id="un_box">##USERNAMETEXTBOX##</div>
+<div class="login-inputs_fields" id="password">Password:</div>
+<div class="login-inputs_box" id="pw_box">##PASSWORDTEXTBOX##</div>
+<div class="login-inputs_link">##LOGINLINK##</div>
+<div class="login-inputs_cookie">##COOKIEMSG##</div>
+<div class="login-inputs_forgotPassword">##FORGOTPASSWORD##</div>
+```
+*Login Plugin - **Logged In View** HTML:*
+```html
+<div class="logged-in">
+<div>You are logged in as:</div>
+<div><strong>##MEMNAME##</strong><br>
+##LOGOUT##</div>
+<div>##REENTERSITE##</div>
+</div>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=18&ssid=100061&vnf=1)
+***
+### Login 3:
+![Login v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/login-3.jpg)
+
+*Version-specific HTML:*
+```html
+<div id="login-bg" class="login opt3">
+<div class="login-left">
+<div class="login-wrap">
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://www.ceclients.com/sites/SiteSpecificFolder/images/login_logo_white.png" border="0" alt="Club logo"></a></div>
+<div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
+<div class="login-inputs">[LOGIN PLUGIN HERE]</div>
+</div>
+</div>
+<div class="login-right">
+<div class="login-bg-img">[MINIPAGE PLUGIN HERE]</div>
+</div>
+</div>
+```
+*Login Plugin - **Login View** HTML:*
+```html
+<div id="login_error">##ERRORMESSAGE##</div>
+<div class="login-inputs_fields" id="username">Username:</div>
+<div class="login-inputs_box" id="un_box">##USERNAMETEXTBOX##</div>
+<div class="login-inputs_fields" id="password">Password:</div>
+<div class="login-inputs_box" id="pw_box">##PASSWORDTEXTBOX##</div>
+<div class="login-inputs_link">##LOGINLINK##</div>
+<div class="login-inputs_cookie">##COOKIEMSG##</div>
+<div class="login-inputs_forgotPassword">##FORGOTPASSWORD##</div>
+```
+*Login Plugin - **Logged In View** HTML:*
+```html
+<div class="logged-in">
+<div>You are logged in as:</div>
+<div><strong>##MEMNAME##</strong><br>
+##LOGOUT##</div>
+<div>##REENTERSITE##</div>
+</div>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=19&ssid=100062&vnf=1)
+***
