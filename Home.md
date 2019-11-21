@@ -5,4 +5,5 @@ Jump to:
 [Footers](https://github.com/clube-fed/essential-templates-2020/wiki/footers) , 
 [Login](https://github.com/clube-fed/essential-templates-2020/wiki/login) , 
 [Calendars](https://github.com/clube-fed/essential-templates-2020/wiki/calendars) , 
+[Articles](https://github.com/clube-fed/essential-templates-2020/wiki/articles) , 
 [Cards](https://github.com/clube-fed/essential-templates-2020/wiki/cards)
