@@ -1,5 +1,7 @@
 ## Overview:
-**Hamburger Menu:** The mobile menu is triggered by the `navbar-expand-*` class in the `nav` element. For example, all version examples below (except for v4) use `navbar-expand-xl`, which shows the hamburger menu at 1199px and down. Header version 4 is always a hamburger menu, so no `navbar-expand-*` class is needed.
+**Desktop Nav:** The desktop nav is triggered by the `navbar-expand-*` class in the `nav` element. For example, all version examples below (except for v4) use `navbar-expand-xl`, which shows the desktop nav menu at 1200px and up. Header version 4 is always a hamburger menu, so no `navbar-expand-*` class is needed since the hamburger is the default state.
+
+**Mobile:** The mobile header should always look the same, regardless of which desktop version they have chosen (per Design Team). For this reason, there is a dedicated `header-mobile.scss` file in the layout folder.
 
 **Resource links:** [Bootstrap 4.3 Navbar](https://getbootstrap.com/docs/4.3/components/navbar/)
 ***
@@ -7,6 +9,7 @@
 ### Header 1:
 ![Header v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-1.jpg)
 * Has character separating top nav items.
+* Nav is right-aligned in header
 
 *Version-specific HTML:*
 ```html
@@ -29,6 +32,9 @@
 ***
 ### Header 2:
 ![Header v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-2.jpg)
+* Has character separating top nav items.
+* Nav is centered in header
+* Uses js to copy last child (login/logout) to outside of the navbar-collapse for flex purposes
 
 *Version-specific HTML:*
 ```html
@@ -60,6 +66,10 @@ $j('header.opt2').each(function(){
 ***
 ### Header 3:
 ![Header v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-3.jpg)
+* Has character separating top nav items.
+* Nav is right-aligned in header
+* Has semitransparent background
+* Has dedicated white logo for desktop, since mobile will be dark logo on white background.
 
 *Version-specific HTML:*
 ```html
@@ -82,6 +92,7 @@ $j('header.opt2').each(function(){
 ***
 ### Header 4:
 ![Header v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-4.jpg)
+* Always hamburger menu
 
 *Version-specific HTML:*
 ```html
@@ -115,8 +126,9 @@ $j('header.opt4').each(function(){
 ### Header 5: 
 ![Header v5](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-5.jpg)
 * Split nav
-* Logo is always centered on page.
 * In sitebuilder, create separate folders for left-side nav items and right-side nav items.
+* Logo is always centered on page.
+* Has dedicated white logo for desktop, since mobile will be dark logo on white background.
 
 *Version-specific HTML:*
 ```html
@@ -144,6 +156,7 @@ $j('header.opt4').each(function(){
 ### Header Utility Bar: 
 ![Header Utility Bar](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-utility-bar.jpg)
 * The utility bar can be placed above any header version (per Design Team).
+* Utility bar will sit below the header on mobile, by giving it a flex order of 1.
 
 *Place the HTML immediately inside the `header`, directly above the `nav` element:*
 ```html
