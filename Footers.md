@@ -1,1 +1,62 @@
-test
+## Overview:
+
+
+**Jump to:** [Footer 1](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-1) , [Footer 2](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-2) , [Footer 3](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-3)
+***
+
+### Footer 1:
+![Footer v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-1.jpg)
+
+*Version-specific HTML:*
+```html
+<footer class="opt1">
+<div>Summit Park Golf &amp; Country Club</div>
+<div>
+<ul>
+    <li><span class="nc-icon-glyph location_pin"></span>4600 McAuley Pl. Cincinnati, OH 45242</li>
+    <li><span class="nc-icon-glyph ui-3_phone"></span>Phone: <a href="tel:+18004481475">(800) 448-1475</a></li>
+    <li><span class="nc-icon-glyph ui-1_email-85"></span><a href="#">Contact Us</a></li>
+</ul>
+</div>
+</footer>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
+***
+### Footer 2:
+![Footer v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-2.jpg)
+
+*Version-specific HTML:*
+```html
+<footer class="opt2">
+<div class="social">[SOCIAL MEDIA MENU PLUGIN]</div>
+<div>
+<ul>
+    <li><span class="nc-icon-glyph location_pin"></span>4600 McAuley Pl. Cincinnati, OH 45242</li>
+    <li><span class="nc-icon-glyph ui-3_phone"></span>Phone: <a href="tel:+18004481475">(800) 448-1475</a></li>
+    <li><span class="nc-icon-glyph ui-1_email-85"></span><a href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>© ##CURRENTYEAR## Country Club. All Rights Reserved.</div>
+</footer>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
+***
+### Footer 3:
+![Footer v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-3.jpg)
+
+*Version-specific HTML:*
+```html
+<footer class="opt3">
+<div class="social">[SOCIAL MEDIA MENU PLUGIN]</div>
+<div>
+<ul>
+    <li><span class="nc-icon-glyph location_pin"></span>4600 McAuley Pl. Cincinnati, OH 45242</li>
+    <li><span class="nc-icon-glyph ui-3_phone"></span>Phone: <a href="tel:+18004481475">(800) 448-1475</a></li>
+    <li><span class="nc-icon-glyph ui-1_email-85"></span><a href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>© ##CURRENTYEAR## Country Club. All Rights Reserved.</div>
+</footer>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=14&ssid=100057&vnf=1)
+***
