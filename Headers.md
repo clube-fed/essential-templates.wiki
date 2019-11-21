@@ -1,12 +1,13 @@
 ## Overview:
-The mobile menu is triggered by the `navbar-expand-*` class in the `nav` element. For example, all version examples below (except for v4) use `navbar-expand-xl`, which shows the hamburger menu at 1199px and down. Header version 4 is always a hamburger menu, so no `navbar-expand-*` class is needed.
+**Hamburger Menu:** The mobile menu is triggered by the `navbar-expand-*` class in the `nav` element. For example, all version examples below (except for v4) use `navbar-expand-xl`, which shows the hamburger menu at 1199px and down. Header version 4 is always a hamburger menu, so no `navbar-expand-*` class is needed.
 
-Resource links: [Bootstrap 4.3 Navbar](https://getbootstrap.com/docs/4.3/components/navbar/)
+**Resource links:** [Bootstrap 4.3 Navbar](https://getbootstrap.com/docs/4.3/components/navbar/)
 ***
 
 ### Header 1:
 ![Header v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-1.jpg)
 * Has character separating top nav items.
+
 *Version-specific HTML:*
 ```html
 <header class="opt1">
@@ -24,6 +25,7 @@ Resource links: [Bootstrap 4.3 Navbar](https://getbootstrap.com/docs/4.3/compone
 </header>
 <!-- end header -->
 ```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
 ***
 ### Header 2:
 ![Header v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-2.jpg)
@@ -54,6 +56,7 @@ $j('header.opt2').each(function(){
     $j('a.log-link', this).wrap( "<div class='nav-log-wrap'></div>" );
 });
 ```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
 ***
 ### Header 3:
 ![Header v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-3.jpg)
@@ -75,6 +78,7 @@ $j('header.opt2').each(function(){
 </header>
 <!-- end header -->
 ```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=12&ssid=100055&vnf=1)
 ***
 ### Header 4:
 ![Header v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-4.jpg)
@@ -106,6 +110,7 @@ $j('header.opt4').each(function(){
     $j('a.log-link', this).prepend( "<span class='nc-icon-outline ui-1_lock'></span>" );
 });
 ```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
 ***
 ### Header 5: 
 ![Header v5](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-5.jpg)
@@ -134,3 +139,17 @@ $j('header.opt4').each(function(){
 </header>
 <!-- end header -->
 ```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=14&ssid=100057&vnf=1)
+***
+### Header Utility Bar: 
+![Header Utility Bar](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-utility-bar.jpg)
+* The utility bar can be placed above any header version (per Design Team).
+
+*Place the HTML immediately inside the `header`, directly above the `nav` element:*
+```html
+<div class="header-utility-bar">
+<div class="welcome">Welcome back, ##MEMNAME##!</div>
+<div class="quick-links opt4">[UTILITY MENU PLUGIN HERE]</div>
+</div>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=23&ssid=100066&vnf=1)
