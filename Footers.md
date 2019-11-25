@@ -16,6 +16,7 @@
     <li><span class="nc-icon-glyph location_pin"></span>4600 McAuley Pl. Cincinnati, OH 45242</li>
     <li><span class="nc-icon-glyph ui-3_phone"></span>Phone: <a href="tel:+18004481475">(800) 448-1475</a></li>
     <li><span class="nc-icon-glyph ui-1_email-85"></span><a href="#">Contact Us</a></li>
+    <li>© ##CURRENTYEAR## Country Club. Site by <a target="_blank" href="https://www.clubessential.com?pageRef=##REFLINK##">Clubessential</a></li>
 </ul>
 </div>
 </footer>
@@ -36,7 +37,7 @@
     <li><span class="nc-icon-glyph ui-1_email-85"></span><a href="#">Contact Us</a></li>
 </ul>
 </div>
-<div>© ##CURRENTYEAR## Country Club. All Rights Reserved.</div>
+<div>© ##CURRENTYEAR## Country Club. Site by <a target="_blank" href="https://www.clubessential.com?pageRef=##REFLINK##">Clubessential</a></div>
 </footer>
 ```
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
@@ -55,7 +56,7 @@
     <li><span class="nc-icon-glyph ui-1_email-85"></span><a href="#">Contact Us</a></li>
 </ul>
 </div>
-<div>© ##CURRENTYEAR## Country Club. All Rights Reserved.</div>
+<div>© ##CURRENTYEAR## Country Club. Site by <a target="_blank" href="https://www.clubessential.com?pageRef=##REFLINK##">Clubessential</a></div>
 </footer>
 ```
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=14&ssid=100057&vnf=1)
