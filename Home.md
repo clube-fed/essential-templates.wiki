@@ -11,5 +11,7 @@ Jump to:
 
 
 ***
-The Design Team generated [this PDF](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/PreDesignedLayouts2020_Notes.pdf) to summarize each page of the Essential Template designs.
+Here is the [Invision link](https://invis.io/W5UT2F23687) that is being passed around for sharing with clients.
+
+Here is [a PDF](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/PreDesignedLayouts2020_Notes.pdf) that the Design Team generated to summarize each page of the Essential Template designs.
 
