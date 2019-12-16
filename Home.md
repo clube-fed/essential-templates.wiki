@@ -8,3 +8,8 @@ Jump to:
 [Articles](https://github.com/clube-fed/essential-templates-2020/wiki/articles) , 
 [Albums](https://github.com/clube-fed/essential-templates-2020/wiki/albums) , 
 [Cards](https://github.com/clube-fed/essential-templates-2020/wiki/cards)
+
+
+***
+The Design Team generated [this PDF](#) to summarize each page of the Essential Template designs.
+
