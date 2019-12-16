@@ -11,7 +11,9 @@
 ### Header 1:
 ![Header v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-1.jpg)
 * Has character separating top nav items.
-* Nav is right-aligned in header
+* Left-aligned logo
+* Right-aligned navigation
+* Right-aligned login with icon
 
 *Version-specific HTML:*
 ```html
@@ -35,7 +37,9 @@
 ### Header 2:
 ![Header v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-2.jpg)
 * Has character separating top nav items.
-* Nav is centered in header
+* Left-aligned logo
+* Center-aligned navigation
+* Right-aligned login button
 * Uses js to copy last child (login/logout) to outside of the navbar-collapse for flex purposes
 
 *Version-specific HTML:*
@@ -69,7 +73,9 @@ $j('header.opt2').each(function(){
 ### Header 3:
 ![Header v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-3.jpg)
 * Has character separating top nav items.
-* Nav is right-aligned in header
+* Left-aligned logo
+* Right-aligned navigation
+* Right-aligned login with icon
 * Has semitransparent background
 * Has dedicated white logo for desktop, since mobile will be dark logo on white background.
 
@@ -94,7 +100,9 @@ $j('header.opt2').each(function(){
 ***
 ### Header 4:
 ![Header v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-4.jpg)
-* Always hamburger menu
+* Left-aligned hamburger menu (menu will flyout to display options)
+* Center-aligned logo
+* Right-aligned member login with icon
 
 *Version-specific HTML:*
 ```html
