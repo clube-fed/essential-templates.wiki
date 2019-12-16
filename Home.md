@@ -11,5 +11,5 @@ Jump to:
 
 
 ***
-The Design Team generated [this PDF](#) to summarize each page of the Essential Template designs.
+The Design Team generated [this PDF](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/PreDesignedLayouts2020_Notes.pdf) to summarize each page of the Essential Template designs.
 
