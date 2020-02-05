@@ -22,3 +22,27 @@
 ```
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=21&ssid=100064&vnf=1)
 ***
+
+### Articles 2:
+![Articles v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/articles-2.jpg)
+
+*Version-specific HTML:*
+```html
+<div class="articles opt3">
+<div class="priv-hm-title">Latest News &amp; Announcements</div>
+<a class="view-all-link" href="ARCHIVEDARTICLESURL">News Articles</a>
+[ARTICLES PLUGN HERE]
+</div>
+```
+*Articles - **Item HTML**:*
+```html
+<a class="article-wrap" href="##ARTICLELINK##">
+<div class="article-info">
+<div class="article-postdate">Posted ##POSTDATE##</div>
+<div class="article-subject">##SUBJECT##</div>
+<div class="article-cta"><span class="nc-icon-outline arrows-1_circle-right-37"></span></div>
+</div>
+</a>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option3)
+***
