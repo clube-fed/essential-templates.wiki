@@ -46,3 +46,27 @@
 ```
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option3)
 ***
+
+### Articles 3:
+![Articles v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/articles-3.jpg)
+
+*Version-specific HTML:*
+```html
+<div class="articles opt4">
+<div class="priv-hm-title">Latest News &amp; Announcements</div>
+[ARTICLES PLUGN HERE]
+</div>
+```
+*Articles - **Item HTML**:*
+```html
+<a class="article-wrap" href="##ARTICLELINK##">
+<div class="article-image">##ARTICLEIMAGE##[INSERT DEFAULT IMAGE HERE]</div>
+<div class="article-info">
+<div class="article-postdate">Posted ##POSTDATE##</div>
+<div class="article-subject">##SUBJECT##</div>
+<div class="article-cta"><span class="nc-icon-outline arrows-1_circle-right-37"></span></div>
+</div>
+</a>
+```
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option4)
+***
