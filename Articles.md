@@ -11,7 +11,7 @@
 ```html
 <div class="articles opt2">
 <div class="priv-hm-title">Latest News</div>
-[ARTICLES PLUGN HERE]
+[ARTICLES PLUGIN HERE]
 <a class="view-all-link" href="ARCHIVEDARTICLESURL">Archived News</a>
 </div>
 ```
@@ -31,7 +31,7 @@
 <div class="articles opt3">
 <div class="priv-hm-title">Latest News &amp; Announcements</div>
 <a class="view-all-link" href="ARCHIVEDARTICLESURL">News Articles</a>
-[ARTICLES PLUGN HERE]
+[ARTICLES PLUGIN HERE]
 </div>
 ```
 *Articles - **Item HTML**:*
@@ -54,7 +54,7 @@
 ```html
 <div class="articles opt4">
 <div class="priv-hm-title">Latest News &amp; Announcements</div>
-[ARTICLES PLUGN HERE]
+[ARTICLES PLUGIN HERE]
 </div>
 ```
 *Articles - **Item HTML**:*
