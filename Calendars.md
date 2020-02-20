@@ -31,6 +31,9 @@
 *Version-specific JS:*
 ```javascript
 $j('.calendar.opt1 [id$="EventsWrapper"] > div').each(function(){
+    $j(this).contents().unwrap();
+});
+$j('.calendar.opt1 [id$="EventsWrapper"] > a').each(function(){
     $j('.event-image', this).css('background-image', "url("+ $j('.event-image img', this).attr("src") +")");
     //var eventTitle = $j('.event-title',this).text();
     //$j( '.event-image img:first-child', this ).attr('alt',eventTitle);
@@ -69,6 +72,9 @@ $j('.calendar.opt1 [id$="EventsWrapper"] > div').each(function(){
 *Version-specific JS:*
 ```javascript
 $j('.calendar.opt2 [id$="EventsWrapper"] > div').each(function(){
+    $j(this).contents().unwrap();
+});  
+$j('.calendar.opt2 [id$="EventsWrapper"] > a').each(function(){
     $j('.event-image', this).css('background-image', "url("+ $j('.event-image img', this).attr("src") +")");
     //var eventTitle = $j('.event-title',this).text();
     //$j( '.event-image img:first-child', this ).attr('alt',eventTitle);
@@ -106,6 +112,9 @@ $j('.calendar.opt2 [id$="EventsWrapper"] > div').each(function(){
 *Version-specific JS:*
 ```javascript
 $j('.calendar.opt3 [id$="EventsWrapper"] > div').each(function(){
+    $j(this).contents().unwrap();
+});
+$j('.calendar.opt3 [id$="EventsWrapper"] > a').each(function(){
     $j('.event-image', this).css('background-image', "url("+ $j('.event-image img', this).attr("src") +")");
     //var eventTitle = $j('.event-title',this).text();
     //$j( '.event-image img:first-child', this ).attr('alt',eventTitle);
