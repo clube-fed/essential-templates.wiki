@@ -6,10 +6,21 @@
 
 ### Public Home:
 
-*HTML:*
 ```html
 <a href="#main" class="skip-main">Skip to main content</a>
 <div class="sitewrap public home">
+[PUBLIC HEADER DYNAMIC SECTION PLUGIN HERE]
+[CONTENT AREA PLUGIN HERE]
+[PUBLIC FOOTER DYNAMIC SECTION PLUGIN HERE]
+</div>
+[SCRIPTS DYNAMIC SECTION PLUGIN HERE]
+```
+***
+### Public Content:
+
+```html
+<a href="#main" class="skip-main">Skip to main content</a>
+<div class="sitewrap public content">
 [PUBLIC HEADER DYNAMIC SECTION PLUGIN HERE]
 [CONTENT AREA PLUGIN HERE]
 [PUBLIC FOOTER DYNAMIC SECTION PLUGIN HERE]
