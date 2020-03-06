@@ -6,7 +6,7 @@
 
 ### Public Home:
 
-*Version-specific HTML:*
+*HTML:*
 ```html
 <a href="#main" class="skip-main">Skip to main content</a>
 <div class="sitewrap public home">
