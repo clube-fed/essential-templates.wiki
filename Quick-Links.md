@@ -36,9 +36,6 @@
 [QUICK LINKS MENU PLUGIN HERE]
 </div>
 ```
-**Example of icon classes to put in each quick link's Page Title Class field in Sitebuilder:**
-
-`nc-icon-outline users_circle-10`
 
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option2)
 ***
