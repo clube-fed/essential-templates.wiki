@@ -11,7 +11,7 @@
 ```html
 <div class="quick-links opt1">
 <div class="welcome">
-<h1>Welcome back, ##MEMNAME##<span class="placeholder-mem-name">Joseph Membership</span>!</h1>
+<h1>Welcome back, ##MEMNAME##!</h1>
 <div>Your unspent minimum is: ##STMTCURR_Minimum_Unspent_STMTCURR##</div>
 </div>
 [QUICK LINKS MENU PLUGIN HERE]
