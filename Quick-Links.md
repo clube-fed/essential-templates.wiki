@@ -1,68 +1,44 @@
 ## Overview:
 
 
-**Jump to:** [Basic Scrolling Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album) , [Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery)
+**Jump to:** [Quick Links 1](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-1) , [Quick Links 2](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-2)
 ***
 
-### Basic Scrolling Album:
-![Basic Scrolling Album](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-scrolling.jpg)
+### Quick Links 1:
+![Quick Links 1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/quick-links-1.jpg)
 
 *Version-specific HTML:*
 ```html
-<div class="scroll-album">
-[PHOTO ALBUM PLUGIN HERE]
+<div class="quick-links opt1">
+<div class="welcome">
+<h1>Welcome back, ##MEMNAME##<span class="placeholder-mem-name">Joseph Membership</span>!</h1>
+<div>Your unspent minimum is: ##STMTCURR_Minimum_Unspent_STMTCURR##</div>
+</div>
+[QUICK LINKS MENU PLUGIN HERE]
 </div>
 ```
-**Photo Album Settings:**
+**Example of icon classes to put in each quick link's Page Title Class field in Sitebuilder:**
 
-![Basic Scrolling Album Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-scrolling-settings.jpg)
+`nc-icon-outline users_circle-10`
 
-**Fields to copy/paste:**
-
-*Next Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>`
-
-*Previous Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>`
-
-*Events:* (all fields empty)
-
-*Image* - Plugin HTML Layout:
-```html
-<div class="album-image" style="background-image:url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span>##PREVIOUSIMAGE####NEXTIMAGE##</div>
-```
-
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option3)
 ***
 
-### Basic Thumbnails Gallery:
-![Basic Thumbnails Gallery](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-thumbs.jpg)
+### Quick Links 2:
+![Quick Links 2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/quick-links-2.jpg)
 
 *Version-specific HTML:*
 ```html
-<div class="thumbs-album">
-[PHOTO ALBUM PLUGIN HERE]
+<div class="quick-links opt2">
+<div class="welcome">
+<h1>Welcome back, ##MEMNAME##!</h1>
+</div>
+[QUICK LINKS MENU PLUGIN HERE]
 </div>
 ```
-**Photo Album Settings:**
+**Example of icon classes to put in each quick link's Page Title Class field in Sitebuilder:**
 
-![Basic Thumbnails Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-thumbs-settings.jpg)
+`nc-icon-outline users_circle-10`
 
-**Fields to copy/paste:**
-
-*Next Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>`
-
-*Previous Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>`
-
-*Events:* (all fields empty)
-
-*Image* - Plugin HTML Layout:
-```html
-##THUMBSTABLE##<div class="thumbs-arrows-wrap">##PREVIOUSIMAGE####CURRENTIMAGENUMBER## of ##TOTALIMAGESCOUNT####NEXTIMAGE##</div>
-```
-
-*Thumbnails* - HTML Template:
-```html
-##STARTTHUMBLINK####LIGHTBOXIMAGE####ENDTHUMBLINK##
-```
-
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option2)
 ***
