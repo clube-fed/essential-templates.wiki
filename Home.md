@@ -8,7 +8,7 @@ Jump to:
 [Articles](https://github.com/clube-fed/essential-templates-2020/wiki/articles) , 
 [Albums](https://github.com/clube-fed/essential-templates-2020/wiki/albums) , 
 [Cards](https://github.com/clube-fed/essential-templates-2020/wiki/cards) , 
-[Quick Links](https://github.com/clube-fed/essential-templates-2020/wiki/quick-links) , 
+[Quick Links](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links) , 
 [Masterpages](https://github.com/clube-fed/essential-templates-2020/wiki/masterpages)
 
 
