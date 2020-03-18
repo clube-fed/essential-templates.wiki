@@ -9,7 +9,7 @@
 
 *Version-specific HTML:*
 ```html
-<div class="quick-links opt1">
+<div class="quick-links opt1">[MINI PAGE PLUGIN HERE]
 <div class="welcome">
 <h1>Welcome back, ##MEMNAME##!</h1>
 <div>Your unspent minimum is: ##STMTCURR_Minimum_Unspent_STMTCURR##</div>
@@ -29,7 +29,7 @@
 
 *Version-specific HTML:*
 ```html
-<div class="quick-links opt2">
+<div class="quick-links opt2">[MINI PAGE PLUGIN HERE]
 <div class="welcome">
 <h1>Welcome back, ##MEMNAME##!</h1>
 </div>
