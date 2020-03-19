@@ -7,7 +7,8 @@ Jump to:
 [Calendars](https://github.com/clube-fed/essential-templates-2020/wiki/calendars) , 
 [Articles](https://github.com/clube-fed/essential-templates-2020/wiki/articles) , 
 [Albums](https://github.com/clube-fed/essential-templates-2020/wiki/albums) , 
-[Cards](https://github.com/clube-fed/essential-templates-2020/wiki/cards) , 
+[Cards](https://github.com/clube-fed/essential-templates-2020/wiki/cards) ,
+[Cross-marketing](https://github.com/clube-fed/essential-templates-2020/wiki/Cross-marketing) , 
 [Quick Links](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links) , 
 [Masterpages](https://github.com/clube-fed/essential-templates-2020/wiki/masterpages)
 
