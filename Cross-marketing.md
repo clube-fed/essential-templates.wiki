@@ -6,7 +6,7 @@
 <div class="crossmarketing-panel">[MINI PAGE PLUGIN HERE]
 <div class="container align-items-center justify-content-center d-flex">
 <div class="row justify-content-center">
-<div class="col-12 col-lg-8">[MINI PAGE PLUGIN HERE]</div>
+<div class="col-12 col-lg-10">[MINI PAGE PLUGIN HERE]</div>
 </div>
 </div>
 </div>
