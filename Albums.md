@@ -20,15 +20,24 @@
 
 **Fields to copy/paste:**
 
-*Next Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>`
+*Next Image/Page Text:* 
+```html
+<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>
+```
 
-*Previous Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>`
+*Previous Image/Page Text:* 
+```html
+<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>
+```
 
 *Events:* (all fields empty)
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="album-image" style="background-image:url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span>##PREVIOUSIMAGE####NEXTIMAGE##</div>
+<div class="album-image" style="background-image:url(##IMAGEPATH##);">
+<span style="opacity: 0;">##IMAGE##</span>
+##PREVIOUSIMAGE####NEXTIMAGE##
+</div>
 ```
 
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
@@ -49,15 +58,23 @@
 
 **Fields to copy/paste:**
 
-*Next Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>`
+*Next Image/Page Text:* 
+```html
+<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>
+```
 
-*Previous Image/Page Text:* `<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>`
+*Previous Image/Page Text:* 
+```html
+<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>
+```
 
 *Events:* (all fields empty)
 
 *Image* - Plugin HTML Layout:
 ```html
-##THUMBSTABLE##<div class="thumbs-arrows-wrap">##PREVIOUSIMAGE####CURRENTIMAGENUMBER## of ##TOTALIMAGESCOUNT####NEXTIMAGE##</div>
+##THUMBSTABLE##<div class="thumbs-arrows-wrap">
+##PREVIOUSIMAGE####CURRENTIMAGENUMBER## of ##TOTALIMAGESCOUNT####NEXTIMAGE##
+</div>
 ```
 
 *Thumbnails* - HTML Template:
@@ -110,7 +127,8 @@ aBeforeTransition(gallerySettings);
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span>
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
+<span style="opacity: 0;">##IMAGE##</span>
 <div class="banner-arrows">##PREVIOUSIMAGE####NEXTIMAGE##</div>
 </div>
 ```
@@ -133,9 +151,15 @@ aBeforeTransition(gallerySettings);
 
 **Fields to copy/paste:**
 
-*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+*Next Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+```
 
-*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+*Previous Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+```
 
 *Events - OnPluginLoadFinish:* 
 ```html
@@ -188,7 +212,8 @@ $j().responsifyPhotoAlbum();
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span>
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
+<span style="opacity: 0;">##IMAGE##</span>
 <div class="banner-arrows">##PREVIOUSIMAGE##
 <div class="countWrap">
 <ul class="counter"></ul>
@@ -207,7 +232,9 @@ $j().responsifyPhotoAlbum();
 ```html
 <div class="banner opt3">
 [PHOTO ALBUM PLUGIN HERE]
-<div class="scroll-down">Discover The Club<span class="nc-icon-outline arrows-1_minimal-down"></span></div>
+<div class="scroll-down">Discover The Club
+<span class="nc-icon-outline arrows-1_minimal-down"></span>
+</div>
 </div>
 ```
 **Photo Album Settings:**
@@ -216,9 +243,15 @@ $j().responsifyPhotoAlbum();
 
 **Fields to copy/paste:**
 
-*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+*Next Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+```
 
-*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+*Previous Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+```
 
 *Events - OnPluginLoadFinish:* 
 ```html
@@ -233,7 +266,8 @@ aBeforeTransition(gallerySettings);
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span>
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
+<span style="opacity: 0;">##IMAGE##</span>
 <div class="banner-arrows">##PREVIOUSIMAGE####NEXTIMAGE##</div>
 </div>
 ```
@@ -248,7 +282,9 @@ aBeforeTransition(gallerySettings);
 ```html
 <div class="banner opt4">
 [PHOTO ALBUM PLUGIN HERE]
-<div class="scroll-down"><span class="nc-icon-outline arrows-1_minimal-down"></span></div>
+<div class="scroll-down">
+<span class="nc-icon-outline arrows-1_minimal-down"></span>
+</div>
 </div>
 ```
 **Photo Album Settings:**
@@ -257,9 +293,15 @@ aBeforeTransition(gallerySettings);
 
 **Fields to copy/paste:**
 
-*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+*Next Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+```
 
-*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+*Previous Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+```
 
 *Events - OnPluginLoadFinish:* 
 ```html
@@ -274,7 +316,9 @@ aBeforeTransition(gallerySettings);
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span></div>
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
+<span style="opacity: 0;">##IMAGE##</span>
+</div>
 <div class="banner-text">Arrive. Exhale. Unwind.</div>
 ```
 
@@ -288,7 +332,9 @@ aBeforeTransition(gallerySettings);
 ```html
 <div class="banner opt5">
 [PHOTO ALBUM PLUGIN HERE]
-<div class="scroll-down">Discover Summit Park<span class="nc-icon-outline arrows-1_minimal-down"></span></div>
+<div class="scroll-down">Discover Summit Park
+<span class="nc-icon-outline arrows-1_minimal-down"></span>
+</div>
 </div>
 ```
 **Photo Album Settings:**
@@ -297,9 +343,15 @@ aBeforeTransition(gallerySettings);
 
 **Fields to copy/paste:**
 
-*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+*Next Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+```
 
-*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+*Previous Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+```
 
 *Events - OnPluginLoadFinish:* 
 ```html
@@ -314,7 +366,9 @@ aBeforeTransition(gallerySettings);
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span></div>
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
+<span style="opacity: 0;">##IMAGE##</span>
+</div>
 ```
 
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option5)
