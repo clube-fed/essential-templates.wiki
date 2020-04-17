@@ -1,8 +1,8 @@
 ## Overview:
 
 
-**Jump to:** [Basic Scrolling Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album) , [Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery) , 
-[Album 1](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-1) , [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-2) , [Album 3](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-3) , [Album 4](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-4) , [Album 5](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-5)
+**Jump to:** [Basic Scrolling Album](https://github.com/clube-fed/essential-templates-2020/wiki/albums#basic-scrolling-album) , [Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/albums#basic-thumbnails-gallery) , 
+[Album 1](https://github.com/clube-fed/essential-templates-2020/wiki/albums#album-1) , [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/albums#album-2) , [Album 3](https://github.com/clube-fed/essential-templates-2020/wiki/albums#album-3) , [Album 4](https://github.com/clube-fed/essential-templates-2020/wiki/albums#album-4) , [Album 5](https://github.com/clube-fed/essential-templates-2020/wiki/albums#album-5)
 ***
 
 ### Basic Scrolling Album:
