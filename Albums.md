@@ -86,14 +86,26 @@ Discover Summit Park
 
 **Fields to copy/paste:**
 
-*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+*Next Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+```
 
-*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+*Previous Image/Page Text:* 
+```html
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+```
 
-*Events - OnPluginLoadFinish:* `aFirstLoad(gallerySettings);
-$j().responsifyPhotoAlbum();`
+*Events - OnPluginLoadFinish:* 
+```html
+aFirstLoad(gallerySettings);
+$j().responsifyPhotoAlbum();
+```
 
-*Events - OnBeforeTransitionStarts:* `aBeforeTransition(gallerySettings);`
+*Events - OnBeforeTransitionStarts:* 
+```html
+aBeforeTransition(gallerySettings);
+```
 
 *Image* - Plugin HTML Layout:
 ```html
@@ -124,7 +136,9 @@ $j().responsifyPhotoAlbum();`
 
 *Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
 
-*Events - OnPluginLoadFinish:* `aFirstLoad(gallerySettings);
+*Events - OnPluginLoadFinish:* 
+```html
+aFirstLoad(gallerySettings);
 $j(".photoGalleryWrapDiv").each(function(i) {
     $j('.counter').append('<li id="'+ $j(this).attr('id')  +'_listItem"></li>');
     $j('.counter #' + gallerySettings.CurrentDivID + '_listItem').addClass('active');
@@ -156,13 +170,20 @@ gallerySettings.TransitionDuration);
  gallerySettings.TransitionComplete(NextID);
 }
 });
-setTimeout($j().responsifyPhotoAlbum, 750);`
+setTimeout($j().responsifyPhotoAlbum, 750);
+```
 
-*Events - OnBeforeTransitionStarts:* `aBeforeTransition(gallerySettings);
-$j('.counter > li').removeClass();`
+*Events - OnBeforeTransitionStarts:* 
+```html
+aBeforeTransition(gallerySettings);
+$j('.counter > li').removeClass();
+```
 
-*Events - OnAfterImageChange:* `$j('.counter #'+gallerySettings.CurrentDivID + '_listItem').addClass('active');
-$j().responsifyPhotoAlbum();`
+*Events - OnAfterImageChange:* 
+```html
+$j('.counter #'+gallerySettings.CurrentDivID + '_listItem').addClass('active');
+$j().responsifyPhotoAlbum();
+```
 
 *Image* - Plugin HTML Layout:
 ```html
