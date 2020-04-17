@@ -1,17 +1,17 @@
 Welcome to the essential-templates-2020 wiki!
 
 Jump to:
-[Headers](https://github.com/clube-fed/essential-templates-2020/wiki/headers) , 
-[Footers](https://github.com/clube-fed/essential-templates-2020/wiki/footers) , 
+[Headers](https://github.com/clube-fed/essential-templates-2020/wiki/Headers) , 
+[Footers](https://github.com/clube-fed/essential-templates-2020/wiki/Footers) , 
 [Subnav](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav) , 
-[Login](https://github.com/clube-fed/essential-templates-2020/wiki/login) , 
-[Calendars](https://github.com/clube-fed/essential-templates-2020/wiki/calendars) , 
-[Articles](https://github.com/clube-fed/essential-templates-2020/wiki/articles) , 
+[Login](https://github.com/clube-fed/essential-templates-2020/wiki/Login) , 
+[Calendars](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars) , 
+[Articles](https://github.com/clube-fed/essential-templates-2020/wiki/Articles) , 
 [Albums](https://github.com/clube-fed/essential-templates-2020/wiki/Albums) , 
-[Cards](https://github.com/clube-fed/essential-templates-2020/wiki/cards) ,
+[Cards](https://github.com/clube-fed/essential-templates-2020/wiki/Cards) ,
 [Cross-marketing](https://github.com/clube-fed/essential-templates-2020/wiki/Cross-marketing) , 
 [Quick Links](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links) , 
-[Masterpages](https://github.com/clube-fed/essential-templates-2020/wiki/masterpages)
+[Masterpages](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages)
 
 
 ***
