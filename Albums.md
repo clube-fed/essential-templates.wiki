@@ -114,13 +114,13 @@ Discover Summit Park
 <i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
 ```
 
-*Events - OnPluginLoadFinish:* 
+*Events > OnPluginLoadFinish:* 
 ```html
 aFirstLoad(gallerySettings);
 $j().responsifyPhotoAlbum();
 ```
 
-*Events - OnBeforeTransitionStarts:* 
+*Events > OnBeforeTransitionStarts:* 
 ```html
 aBeforeTransition(gallerySettings);
 ```
@@ -161,7 +161,7 @@ aBeforeTransition(gallerySettings);
 <i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
 ```
 
-*Events - OnPluginLoadFinish:* 
+*Events > OnPluginLoadFinish:* 
 ```html
 aFirstLoad(gallerySettings);
 $j(".photoGalleryWrapDiv").each(function(i) {
@@ -198,13 +198,13 @@ gallerySettings.TransitionDuration);
 setTimeout($j().responsifyPhotoAlbum, 750);
 ```
 
-*Events - OnBeforeTransitionStarts:* 
+*Events > OnBeforeTransitionStarts:* 
 ```html
 aBeforeTransition(gallerySettings);
 $j('.counter > li').removeClass();
 ```
 
-*Events - OnAfterImageChange:* 
+*Events > OnAfterImageChange:* 
 ```html
 $j('.counter #'+gallerySettings.CurrentDivID + '_listItem').addClass('active');
 $j().responsifyPhotoAlbum();
@@ -253,13 +253,13 @@ $j().responsifyPhotoAlbum();
 <i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
 ```
 
-*Events - OnPluginLoadFinish:* 
+*Events > OnPluginLoadFinish:* 
 ```html
 aFirstLoad(gallerySettings);
 $j().responsifyPhotoAlbum();
 ```
 
-*Events - OnBeforeTransitionStarts:* 
+*Events > OnBeforeTransitionStarts:* 
 ```html
 aBeforeTransition(gallerySettings);
 ```
@@ -303,13 +303,13 @@ aBeforeTransition(gallerySettings);
 <i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
 ```
 
-*Events - OnPluginLoadFinish:* 
+*Events > OnPluginLoadFinish:* 
 ```html
 aFirstLoad(gallerySettings);
 setTimeout($j().responsifyPhotoAlbum,500);
 ```
 
-*Events - OnBeforeTransitionStarts:* 
+*Events > OnBeforeTransitionStarts:* 
 ```html
 aBeforeTransition(gallerySettings);
 ```
@@ -353,13 +353,13 @@ aBeforeTransition(gallerySettings);
 <i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
 ```
 
-*Events - OnPluginLoadFinish:* 
+*Events > OnPluginLoadFinish:* 
 ```html
 aFirstLoad(gallerySettings);
 setTimeout($j().responsifyPhotoAlbum,500);
 ```
 
-*Events - OnBeforeTransitionStarts:* 
+*Events > OnBeforeTransitionStarts:* 
 ```html
 aBeforeTransition(gallerySettings);
 ```
