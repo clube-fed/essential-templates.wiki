@@ -198,3 +198,123 @@ $j().responsifyPhotoAlbum();
 ```
 
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option2)
+***
+
+### Album 3:
+![Album 3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-3.jpg)
+
+*Version-specific HTML:*
+```html
+<div class="banner opt3">
+[PHOTO ALBUM PLUGIN HERE]
+<div class="scroll-down">Discover The Club<span class="nc-icon-outline arrows-1_minimal-down"></span></div>
+</div>
+```
+**Photo Album Settings:**
+
+![Album 3 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album3-settings.jpg)
+
+**Fields to copy/paste:**
+
+*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+
+*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+
+*Events - OnPluginLoadFinish:* 
+```html
+aFirstLoad(gallerySettings);
+$j().responsifyPhotoAlbum();
+```
+
+*Events - OnBeforeTransitionStarts:* 
+```html
+aBeforeTransition(gallerySettings);
+```
+
+*Image* - Plugin HTML Layout:
+```html
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span>
+<div class="banner-arrows">##PREVIOUSIMAGE####NEXTIMAGE##</div>
+</div>
+```
+
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option3)
+***
+
+### Album 4:
+![Album 4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-4.jpg)
+
+*Version-specific HTML:*
+```html
+<div class="banner opt4">
+[PHOTO ALBUM PLUGIN HERE]
+<div class="scroll-down"><span class="nc-icon-outline arrows-1_minimal-down"></span></div>
+</div>
+```
+**Photo Album Settings:**
+
+![Album 4 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album4-settings.jpg)
+
+**Fields to copy/paste:**
+
+*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+
+*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+
+*Events - OnPluginLoadFinish:* 
+```html
+aFirstLoad(gallerySettings);
+setTimeout($j().responsifyPhotoAlbum,500);
+```
+
+*Events - OnBeforeTransitionStarts:* 
+```html
+aBeforeTransition(gallerySettings);
+```
+
+*Image* - Plugin HTML Layout:
+```html
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span></div>
+<div class="banner-text">Arrive. Exhale. Unwind.</div>
+```
+
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option4)
+***
+
+### Album 5:
+![Album 5](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-5.jpg)
+
+*Version-specific HTML:*
+```html
+<div class="banner opt5">
+[PHOTO ALBUM PLUGIN HERE]
+<div class="scroll-down">Discover Summit Park<span class="nc-icon-outline arrows-1_minimal-down"></span></div>
+</div>
+```
+**Photo Album Settings:**
+
+![Album 5 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album5-settings.jpg)
+
+**Fields to copy/paste:**
+
+*Next Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>`
+
+*Previous Image/Page Text:* `<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>`
+
+*Events - OnPluginLoadFinish:* 
+```html
+aFirstLoad(gallerySettings);
+setTimeout($j().responsifyPhotoAlbum,500);
+```
+
+*Events - OnBeforeTransitionStarts:* 
+```html
+aBeforeTransition(gallerySettings);
+```
+
+*Image* - Plugin HTML Layout:
+```html
+<div class="banner-image" style="background-image: url(##IMAGEPATH##);"><span style="opacity: 0;">##IMAGE##</span></div>
+```
+
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option5)
