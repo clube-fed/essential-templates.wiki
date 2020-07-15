@@ -5,7 +5,7 @@
 ***
 
 ### Subnav 1:
-![Subnav v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/subnav-1.jpg)
+![Subnav v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/subnav-2.jpg)
 
 *Version-specific HTML to place inside Dynamic Section:*
 ```html
@@ -16,7 +16,7 @@
 ***
 
 ### Subnav 2:
-![Subnav v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/subnav-2.jpg)
+![Subnav v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/subnav-1.jpg)
 
 *Version-specific HTML to place inside Dynamic Section:*
 ```html
