@@ -153,6 +153,8 @@ $j('.collage.opt3 .mpContent').each(function(){
 ***
 ### Collage 4:
 ![Collage v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/collage-4.png)
+**Note:** This layout uses CSS Grid.
+
 *Version-specific HTML:*
 ```html
 <section class="collage opt4">
