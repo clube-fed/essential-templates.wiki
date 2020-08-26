@@ -1,5 +1,7 @@
 ## Overview:
+Below are examples of course tours.
 
+**Note:** These are not typically options for Essential sites, and only used on Premier and Platinum sites.
 
 **Jump to:** [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-1) , [Course Tour 2](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-2)
 ***
