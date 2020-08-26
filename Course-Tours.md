@@ -5,7 +5,7 @@
 ***
 
 ### Course Tour 1:
-![Course Tour v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-1.jpg)
+![Course Tour v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-1.png)
 
 *Version-specific HTML to place inside Dynamic Section:*
 ```html
@@ -16,7 +16,7 @@
 ***
 
 ### Course Tour 2:
-![Course Tour v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-2.jpg)
+![Course Tour v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-2.png)
 
 *Version-specific HTML to place inside Dynamic Section:*
 ```html
