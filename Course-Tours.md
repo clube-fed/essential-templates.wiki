@@ -1,7 +1,7 @@
 ## Overview:
 
 
-**Jump to:** [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav#subnav-1) , [Course Tour 2](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav#subnav-2)
+**Jump to:** [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-1) , [Course Tour 2](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-2)
 ***
 
 ### Course Tour 1:
