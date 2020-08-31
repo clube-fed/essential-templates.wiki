@@ -20,9 +20,25 @@ Below are examples of course tours.
 ### Course Tour 2:
 ![Course Tour v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-2.png)
 
-*Version-specific HTML to place inside Dynamic Section:*
+*Version-specific HTML to place inside Course Tour Dynamic Section:*
 ```html
 <div class="course-tour opt2">[TAB STRIP PLUGIN HERE]</div>
+```
+
+*Version-specific HTML to place inside each hole's minipage:*
+```html
+<div class="hole-media"><img src="https://via.placeholder.com/911x600?text=911x600"></div>
+<div class="hole-info-wrap wow fadeInRight">
+<div class="hole-info">
+<div class="hole-num">#1 - Par 9</div>
+<div class="hole-yardage"><span class="black">999</span><span class="blue">999</span><span class="white">999</span><span class="red">999</span></div>
+<div class="hole-desc">
+<p><strong>Caddie Notes:</strong><br>
+Etiam ut lectus at augue sagittis sodales id eu metus. Etiam eu magna sollicitudin, pharetra diam ut, vehicula dolor. Integer pharetra velit in velit tempus, ut commodo ipsum tempus. Etiam tincidunt dolor ante, eget pretium sem accumsan vitae. Mauris mattis tempus convallis. Mauris sit amet sapien in massa eleifend commodo.</p>
+</div>
+</div>
+<a href="#" target="_blank" class="scorecard">Download Scorecard<span class="nc-icon-outline arrows-1_circle-right-37" aria-hidden="true"></span></a>
+</div>
 ```
 
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=87&ssid=100343&vnf=1)
