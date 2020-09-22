@@ -6,7 +6,7 @@
 
 ### Content 1:
 - Two column layout. 
-- Script in globalScripts.js will hide the subnav column if no subnav items exist. 
+- Script in globalScripts.js will hide the subnav column and center the content column if no subnav items exist. 
 - To reverse the order so that the subnav column is on the right, the simplest way is to add a `flex-lg-row-reverse` class to the row div.
   
 ![Content v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/content1.jpg)
