@@ -36,7 +36,7 @@
 ### Content 2:
 ![Content v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/content2.jpg)
 
-*Version-specific HTML to place inside Dynamic Section:*
+*Version-specific Page HTML:*
 ```html
 <div class="banner">
 [MINI PAGE PLUGIN HERE]
