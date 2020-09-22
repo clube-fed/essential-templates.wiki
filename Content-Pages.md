@@ -1,0 +1,52 @@
+## Overview:
+
+
+**Jump to:** [Content 1](https://github.com/clube-fed/essential-templates-2020/wiki/Content#content-1) , [Content 2](https://github.com/clube-fed/essential-templates-2020/wiki/Content#content-2)
+***
+
+### Content 1:
+![Content v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/content1.jpg)
+
+*Version-specific Page HTML:*
+```html
+<div class="banner">
+[MINI PAGE PLUGIN HERE]
+</div>
+<!-- end banner -->
+<div class="two-column container">
+<div class="row justify-content-center">
+<div class="col-lg-9">
+[MINI PAGE PLUGIN HERE]
+</div>
+<div class="col-lg-3 order-lg-first d-none d-lg-block">
+[SUBNAV DYNAMIC SECTION PLUGIN HERE]
+</div>
+</div>
+</div>
+<!-- end two-column -->
+```
+
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/content-option1)
+***
+
+### Content 2:
+![Content v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/content2.jpg)
+
+*Version-specific HTML to place inside Dynamic Section:*
+```html
+<div class="banner">
+[MINI PAGE PLUGIN HERE]
+</div>
+<!-- end banner -->
+[SUBNAV DYNAMIC SECTION PLUGIN HERE]
+<div class="one-column container">
+<div class="row justify-content-center">
+<div class="col col-lg-10">
+[MINI PAGE PLUGIN HERE]
+</div>
+</div>
+</div>
+<!-- end one-column -->
+```
+
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/content-option2)
