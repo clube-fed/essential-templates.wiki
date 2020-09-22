@@ -5,6 +5,7 @@ Jump to:
 [Articles](https://github.com/clube-fed/essential-templates-2020/wiki/Articles) , 
 [Calendars](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars) , 
 [Cards](https://github.com/clube-fed/essential-templates-2020/wiki/Cards) ,
+[Content Pages](https://github.com/clube-fed/essential-templates-2020/wiki/Content-Pages) ,
 [Cross-marketing](https://github.com/clube-fed/essential-templates-2020/wiki/Cross-marketing) , 
 [Footers](https://github.com/clube-fed/essential-templates-2020/wiki/Footers) , 
 [Headers](https://github.com/clube-fed/essential-templates-2020/wiki/Headers) , 
