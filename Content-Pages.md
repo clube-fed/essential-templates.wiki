@@ -1,7 +1,7 @@
 ## Overview:
 
 
-**Jump to:** [Content 1](https://github.com/clube-fed/essential-templates-2020/wiki/Content#content-1) , [Content 2](https://github.com/clube-fed/essential-templates-2020/wiki/Content#content-2)
+**Jump to:** [Content 1](https://github.com/clube-fed/essential-templates-2020/wiki/Content-Pages#content-1) , [Content 2](https://github.com/clube-fed/essential-templates-2020/wiki/Content-Pages#content-2)
 ***
 
 ### Content 1:
