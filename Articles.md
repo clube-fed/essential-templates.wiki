@@ -9,7 +9,7 @@
 
 *Version-specific HTML:*
 ```html
-<div class="articles opt2">
+<div class="articles opt1">
 <div class="priv-hm-title">Latest News</div>
 [ARTICLES PLUGIN HERE]
 <a class="view-all-link" href="ARCHIVEDARTICLESURL">Archived News</a>
@@ -28,7 +28,7 @@
 
 *Version-specific HTML:*
 ```html
-<div class="articles opt3">
+<div class="articles opt2">
 <div class="priv-hm-title">Latest News &amp; Announcements</div>
 <a class="view-all-link" href="ARCHIVEDARTICLESURL">News Articles</a>
 [ARTICLES PLUGIN HERE]
@@ -52,7 +52,7 @@
 
 *Version-specific HTML:*
 ```html
-<div class="articles opt4">
+<div class="articles opt3">
 <div class="priv-hm-title">Latest News &amp; Announcements</div>
 [ARTICLES PLUGIN HERE]
 </div>
