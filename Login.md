@@ -84,6 +84,8 @@
 ![Login v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/login-3.jpg)
 
 *Version-specific HTML:*
+
+**Note:** To position the login on the **right** side of the page instead of the left, change the `justify-content-lg-start` class to `justify-content-lg-end`.
 ```html
 <div id="login-bg" class="login opt3 justify-content-lg-start">
 <div class="login-left">
