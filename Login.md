@@ -1,7 +1,7 @@
 ## Overview:
 
 
-**Jump to:** [Login 1](https://github.com/clube-fed/essential-templates-2020/wiki/Logins#login-1) , [Login 2](https://github.com/clube-fed/essential-templates-2020/wiki/Logins#login-2) , [Login 3](https://github.com/clube-fed/essential-templates-2020/wiki/Logins#login-3)
+**Jump to:** [Login 1](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-1) , [Login 2](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-2) , [Login 3](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-3)
 ***
 
 ### Login 1:
