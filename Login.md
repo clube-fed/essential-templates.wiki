@@ -12,7 +12,7 @@
 <div id="login-bg" class="login opt1">
 <div class="login-bg-img">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-wrap">
-<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://clubessential.s3.amazonaws.com/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
 <div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-inputs">[LOGIN PLUGIN HERE]</div>
 </div>
@@ -48,7 +48,7 @@
 <div id="login-bg" class="login opt2">
 <div class="login-left">
 <div class="login-wrap">
-<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://clubessential.s3.amazonaws.com/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
 <div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-inputs">[LOGIN PLUGIN HERE]</div>
 </div>
@@ -90,7 +90,7 @@
 <div id="login-bg" class="login opt3 justify-content-lg-start">
 <div class="login-left">
 <div class="login-wrap">
-<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://clubessential.s3.amazonaws.com/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/login_logo_white.png" border="0" alt="Club logo"></a></div>
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/login_logo_white.png" border="0" alt="Club logo"></a></div>
 <div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-inputs">[LOGIN PLUGIN HERE]</div>
 </div>
