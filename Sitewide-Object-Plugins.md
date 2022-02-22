@@ -1,4 +1,4 @@
-The following goes in the Scripts dynamic section (typically the last dynamic section on each masterpage).
+The following goes in the Sitewide Scripts dynamic section (typically the last dynamic section on each masterpage).
 
 ```html
 <div class="global-scripts minimized scriptA##ADMINLEVEL##" aria-hidden="true">
