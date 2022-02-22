@@ -1,4 +1,3 @@
-## Overview:
 The following goes in the Scripts dynamic section (typically the last dynamic section on each masterpage).
 
 ```html
