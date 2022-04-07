@@ -12,6 +12,7 @@ Jump to:
 [Login](https://github.com/clube-fed/essential-templates-2020/wiki/Login) , 
 [Masterpages](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages) ,
 [Quick Links](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links) , 
+[Sitewide Object Plugins](https://github.com/clube-fed/essential-templates-2020/wiki/Sitewide-Object-Plugins) ,
 [Subnav](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav)
 
 ***
