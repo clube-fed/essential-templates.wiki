@@ -3,7 +3,7 @@ Below are examples of course tours.
 
 **Note:** These are not typically options for Essential sites, and only used on Premier and Platinum sites.
 
-**Jump to:** [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-1) , [Course Tour 2](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-2)
+**Jump to:** [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-1) , [Course Tour 2](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-2) , [Course Tour 3](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-3)
 ***
 
 ### Course Tour 1:
@@ -62,3 +62,41 @@ Etiam ut lectus at augue sagittis sodales id eu metus. Etiam eu magna sollicitud
 ```
 
 [Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=87&ssid=100343&vnf=1)
+***
+
+### Course Tour 3:
+![Course Tour v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-3.png)
+
+*Version-specific HTML to place inside Course Tour Dynamic Section:*
+```html
+<div class="course-tour opt3">[TAB STRIP PLUGIN HERE]</div>
+```
+
+*Version-specific HTML to place inside each tab's minipage:*
+```html
+<div class="hole-wrap">
+<div class="hole-media-wrap">Insert image or video here:&nbsp;<img src="https://via.placeholder.com/611x570?text=611x570"></div>
+<div class="hole-info-wrap">
+<div>
+<h2>Hole #1</h2>
+</div>
+<div>
+<div><span>Par 9</span><span>Men's Handicap: 99</span><span>Women's Handicap: 99</span></div>
+<div>
+<span class="black">999</span>
+<span class="gold">999</span>
+<span class="silver">999</span>
+<span class="turquoise">999</span>
+<span class="copper">999</span>
+</div>
+<div>
+<p><strong>Hole Description</strong><br>
+Mauris odio quam, gravida at tincidunt sed, interdum eu erat. In quis cursus ligula, fermentum molestie lacus. Proin sollicitudin sem elementum ex placerat semper. Etiam in nulla neque. Duis vitae erat nisl. In vitae lectus eu quam tristique dictum. Integer eu pellentesque. Aenean imperdiet ante quis lectus urabitur nec purus at augue efficitur pulvinar non a velit fusce id ante sem.</p>
+</div>
+</div>
+</div>
+</div>
+```
+
+
+***
