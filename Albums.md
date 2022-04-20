@@ -69,7 +69,13 @@
 <em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>
 ```
 
-*Events:* (all fields empty)
+*Events* - OnPluginLoadFinish:
+```html
+$j('.thumbs-arrows-wrap').each(function () {
+var totalPagesText = $j(this).find('span[id^="totalImagesCount"]').text();
+$j(this).addClass("totalpages" + totalPagesText);
+});
+```
 
 *Image* - Plugin HTML Layout:
 ```html
