@@ -1,5 +1,5 @@
 ## Overview:
-
+For the "view all" link, go to the site nav structure in Sitebuilder, then go to Admin > Main Tools > right-click on Articles > View Module. Copy the URL that opens and paste it as your "view all" URL in whichever of the below layouts you use. Then you can add `&tview=2` to the URL if you want it to land on the Archive tab instead of Current Articles.
 
 **Jump to:** [Articles 1](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-1) , [Articles 2](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-2) , [Articles 3](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-3)
 ***
