@@ -12,7 +12,7 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 <div class="articles opt1">
 <div class="priv-hm-title">Latest News</div>
 [ARTICLES PLUGIN HERE]
-<a class="view-all-link" href="ARCHIVEDARTICLESURL">Archived News</a>
+<a class="view-all-link" href="default.aspx?p=v35ArticleList&ssid=">Archived News</a>
 </div>
 ```
 *Articles - **Item HTML**:*
@@ -30,7 +30,7 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 ```html
 <div class="articles opt2">
 <div class="priv-hm-title">Latest News &amp; Announcements</div>
-<a class="view-all-link" href="ARCHIVEDARTICLESURL">News Articles</a>
+<a class="view-all-link" href="default.aspx?p=v35ArticleList&ssid=">News Articles</a>
 [ARTICLES PLUGIN HERE]
 </div>
 ```
