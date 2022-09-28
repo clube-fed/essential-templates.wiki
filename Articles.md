@@ -20,7 +20,7 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 <a href="##ARTICLELINK##" class="article-title">##SUBJECT##</a>
 <div class="article-date">Posted ##POSTDATE##</div>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=21&ssid=100064&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=21&ssid=100064&vnf=1)
 ***
 
 ### Articles 2:
@@ -44,7 +44,7 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 </div>
 </a>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option3)
+[Example](https://www.summitparkclub.com/private-home-option3)
 ***
 
 ### Articles 3:
@@ -68,5 +68,5 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 </div>
 </a>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option4)
+[Example](https://www.summitparkclub.com/private-home-option4)
 ***
