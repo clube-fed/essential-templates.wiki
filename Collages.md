@@ -48,7 +48,7 @@ $j('.collage.opt1 .mpContent').each(function(){
     else{}
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=82&ssid=100338&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=82&ssid=100338&vnf=1)
 ***
 ### Collage 2:
 ![Collage v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/collage-2.png)
@@ -96,7 +96,7 @@ $j('.collage.opt2 .mpContent').each(function(){
     else{}
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=83&ssid=100339&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=83&ssid=100339&vnf=1)
 ***
 ### Collage 3:
 ![Collage v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/collage-3.png)
@@ -149,7 +149,7 @@ $j('.collage.opt3 .mpContent').each(function(){
     else{}
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=84&ssid=100340&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=84&ssid=100340&vnf=1)
 ***
 ### Collage 4:
 ![Collage v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/collage-4.png)
@@ -169,5 +169,5 @@ $j('.collage.opt3 .mpContent').each(function(){
 <!-- end collage opt4 -->
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=85&ssid=100341&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=85&ssid=100341&vnf=1)
 ***
