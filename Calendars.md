@@ -41,7 +41,7 @@ $j('.calendar.opt1 [id$="EventsWrapper"] > a').each(function(){
     $j( '.event-image img + img', this ).attr('aria-hidden','true').attr('alt','');
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=20&ssid=100063&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=20&ssid=100063&vnf=1)
 ***
 ### Calendar 2:
 ![Calendar v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/calendar-2.jpg)
@@ -82,7 +82,7 @@ $j('.calendar.opt2 [id$="EventsWrapper"] > a').each(function(){
     $j( '.event-image img + img', this ).attr('aria-hidden','true').attr('alt','');
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=21&ssid=100064&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=21&ssid=100064&vnf=1)
 ***
 ### Calendar 3:
 ![Calendar v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/calendar-3.jpg)
@@ -122,7 +122,7 @@ $j('.calendar.opt3 [id$="EventsWrapper"] > a').each(function(){
     $j( '.event-image img + img', this ).attr('aria-hidden','true').attr('alt','');
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=22&ssid=100065&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=22&ssid=100065&vnf=1)
 ***
 ### Calendar 4:
 ![Calendar v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/calendar-4.jpg)
@@ -219,5 +219,5 @@ $j('.calendar.opt4 > .mpContent:first-child').each(function(){
     $j(this).css('background-image', "url("+ $j('img', this).attr("src") +")");
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=23&ssid=100066&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=23&ssid=100066&vnf=1)
 ***
