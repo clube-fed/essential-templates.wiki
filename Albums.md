@@ -41,7 +41,7 @@
 </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
+[Example](https://www.summitparkclub.com/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
 ***
 
 ### Basic Thumbnails Gallery:
@@ -89,7 +89,7 @@ $j(this).addClass("totalpages" + totalPagesText);
 ##STARTTHUMBLINK####LIGHTBOXIMAGE####ENDTHUMBLINK##
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
+[Example](https://www.summitparkclub.com/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
 ***
 
 ### Album 1:
@@ -140,7 +140,7 @@ aBeforeTransition(gallerySettings);
 </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option1)
+[Example](https://www.summitparkclub.com/public-home-option1)
 ***
 
 ### Album 2:
@@ -229,7 +229,7 @@ $j().responsifyPhotoAlbum();
     </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option2)
+[Example](https://www.summitparkclub.com/public-home-option2)
 ***
 
 ### Album 3:
@@ -279,7 +279,7 @@ aBeforeTransition(gallerySettings);
 </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option3)
+[Example](https://www.summitparkclub.com/public-home-option3)
 ***
 
 ### Album 4:
@@ -329,7 +329,7 @@ aBeforeTransition(gallerySettings);
 <div class="banner-text">Arrive. Exhale. Unwind.</div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option4)
+[Example](https://www.summitparkclub.com/public-home-option4)
 ***
 
 ### Album 5:
@@ -378,4 +378,4 @@ aBeforeTransition(gallerySettings);
 </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/public-home-option5)
+[Example](https://www.summitparkclub.com/public-home-option5)
