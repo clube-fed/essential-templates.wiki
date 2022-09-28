@@ -266,5 +266,5 @@ Any link placed inside the table will be given the appropriate button style.</p>
 <!-- End Guide -->
 </section>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
+[Example](https://www.summitparkclub.com/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
 ***
