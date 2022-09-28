@@ -32,7 +32,7 @@
 </header>
 <!-- end header -->
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
 ***
 ### Header 2:
 ![Header v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-2.jpg)
@@ -68,7 +68,7 @@ $j('header.opt2').each(function(){
     $j('a.log-link', this).wrap( "<div class='nav-log-wrap'></div>" );
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
 ***
 ### Header 3:
 ![Header v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-3.jpg)
@@ -96,7 +96,7 @@ $j('header.opt2').each(function(){
 </header>
 <!-- end header -->
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=12&ssid=100055&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=12&ssid=100055&vnf=1)
 ***
 ### Header 4:
 ![Header v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-4.jpg)
@@ -131,7 +131,7 @@ $j('header.opt4').each(function(){
     $j('a.log-link', this).prepend( "<span class='nc-icon-outline ui-1_lock'></span>" );
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
 ***
 ### Header 5: 
 ![Header v5](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-5.jpg)
@@ -161,7 +161,7 @@ $j('header.opt4').each(function(){
 </header>
 <!-- end header -->
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=14&ssid=100057&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=14&ssid=100057&vnf=1)
 ***
 ### Header Utility Bar: 
 ![Header Utility Bar](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-utility-bar.jpg)
@@ -175,5 +175,5 @@ $j('header.opt4').each(function(){
 <div class="quick-links opt4">[UTILITY MENU PLUGIN HERE]</div>
 </div>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=23&ssid=100066&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=23&ssid=100066&vnf=1)
 ***
