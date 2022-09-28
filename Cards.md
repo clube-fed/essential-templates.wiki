@@ -56,7 +56,7 @@ $j( '.card-deck.opt1 .card' ).each( function(){
     $j(this).find('.card-img-overlay .mpContent a').contents().unwrap();
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
 ***
 ### Cards 2:
 ![Cards v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/cards-2.jpg)
@@ -109,7 +109,7 @@ $j( '.card-deck.opt2 .card' ).each( function(){
     $j(this).find('.card-img-overlay .mpContent').append("<span class='nc-icon-outline arrows-1_circle-right-37'></span>");
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
 ***
 ### Cards 3:
 ![Cards v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/cards-3.jpg)
@@ -165,7 +165,7 @@ $j( '.card-deck.opt3 .card' ).each( function(){
     $j(this).find('.card-text .mpContent a').contents().unwrap();
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=12&ssid=100055&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=12&ssid=100055&vnf=1)
 ***
 ### Cards 4:
 ![Cards v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/cards-4.jpg)
@@ -211,5 +211,5 @@ $j( '.card-panels.opt4 .card' ).each( function(){
     }
 });
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
 ***
