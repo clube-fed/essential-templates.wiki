@@ -34,7 +34,7 @@ Below are examples of course tours.
 </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=86&ssid=100342&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=86&ssid=100342&vnf=1)
 ***
 
 ### Course Tour 2:
@@ -61,7 +61,7 @@ Etiam ut lectus at augue sagittis sodales id eu metus. Etiam eu magna sollicitud
 </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=87&ssid=100343&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=87&ssid=100343&vnf=1)
 ***
 
 ### Course Tour 3:
