@@ -21,7 +21,7 @@
 
 `nc-icon-outline users_circle-10`
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option3)
+[Example](https://www.summitparkclub.com/private-home-option3)
 ***
 
 ### Quick Links 2:
@@ -37,5 +37,5 @@
 </div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/private-home-option2)
+[Example](https://www.summitparkclub.com/private-home-option2)
 ***
