@@ -30,7 +30,7 @@
 <!-- end two-column -->
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/content-option1)
+[Example](https://www.summitparkclub.com/content-option1)
 ***
 
 ### Content 2:
@@ -53,4 +53,4 @@
 <!-- end one-column -->
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/content-option2)
+[Example](https://www.summitparkclub.com/content-option2)
