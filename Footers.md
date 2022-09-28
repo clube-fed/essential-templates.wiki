@@ -21,7 +21,7 @@
 </div>
 </footer>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
 ***
 ### Footer 2:
 ![Footer v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-2.jpg)
@@ -40,7 +40,7 @@
 <div>© ##CURRENTYEAR## Country Club. Site by <a target="_blank" href="https://www.clubessential.com?pageRef=##REFLINK##">Clubessential</a></div>
 </footer>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
 ***
 ### Footer 3:
 ![Footer v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-3.jpg)
@@ -59,5 +59,5 @@
 <div>© ##CURRENTYEAR## Country Club. Site by <a target="_blank" href="https://www.clubessential.com?pageRef=##REFLINK##">Clubessential</a></div>
 </footer>
 ```
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=14&ssid=100057&vnf=1)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=14&ssid=100057&vnf=1)
 ***
