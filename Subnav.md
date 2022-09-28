@@ -12,7 +12,7 @@
 <div class="sub-nav opt1">[MENU UNORDERED LIST PLUGIN HERE]</div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/content-option1)
+[Example](https://www.summitparkclub.com/content-option1)
 ***
 
 ### Subnav 2:
@@ -23,4 +23,4 @@
 <div class="sub-nav opt2 d-none d-lg-block">[MENU UNORDERED LIST PLUGIN HERE]</div>
 ```
 
-[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/content-option2)
+[Example](https://www.summitparkclub.com/content-option2)
