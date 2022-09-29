@@ -24,6 +24,7 @@ Cards, aka Callouts, are leveraging bootstrap's card model.
 <div class="card-img-overlay">[MINIPAGE PLUGIN HERE]</div>
 </div>
 </div>
+<!-- end card-deck -->
 ```
 *Version-specific JS:*
 ```javascript
@@ -76,6 +77,7 @@ $j( '.card-deck.opt1 .card' ).each( function(){
 <div class="card-img-overlay">[MINIPAGE PLUGIN HERE]</div>
 </div>
 </div>
+<!-- end card-deck -->
 ```
 *Version-specific JS:*
 ```javascript
@@ -133,6 +135,7 @@ $j( '.card-deck.opt2 .card' ).each( function(){
 <div class="card-text">[MINIPAGE PLUGIN HERE]</div>
 </div>
 </div>
+<!-- end card-deck -->
 ```
 *Version-specific JS:*
 ```javascript
@@ -191,6 +194,7 @@ $j( '.card-deck.opt3 .card' ).each( function(){
 </div>
 </div>
 </div>
+<!-- end card-panels -->
 ```
 *Version-specific JS:*
 ```javascript
