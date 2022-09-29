@@ -100,10 +100,11 @@ $j(this).addClass("totalpages" + totalPagesText);
 <div class="banner opt1">
 [PHOTO ALBUM PLUGIN HERE]
 <div class="scroll-down">
-Discover Summit Park
+Discover Our Club
 <span class="nc-icon-outline arrows-1_minimal-down"></span>
 </div>
 </div>
+<!-- end banner -->
 ```
 **Photo Album Settings:**
 
