@@ -35,7 +35,7 @@
 <div>You are logged in as:</div>
 <div><strong>##MEMNAME##</strong><br>
 ##LOGOUT##</div>
-<div>##REENTERSITE##</div>
+<div class="login-inputs_link">##REENTERSITE##</div>
 </div>
 ```
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=17&ssid=100060&vnf=1)
@@ -75,7 +75,7 @@
 <div>You are logged in as:</div>
 <div><strong>##MEMNAME##</strong><br>
 ##LOGOUT##</div>
-<div>##REENTERSITE##</div>
+<div class="login-inputs_link">##REENTERSITE##</div>
 </div>
 ```
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=18&ssid=100061&vnf=1)
@@ -117,7 +117,7 @@
 <div>You are logged in as:</div>
 <div><strong>##MEMNAME##</strong><br>
 ##LOGOUT##</div>
-<div>##REENTERSITE##</div>
+<div class="login-inputs_link">##REENTERSITE##</div>
 </div>
 ```
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=19&ssid=100062&vnf=1)
