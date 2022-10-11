@@ -5,14 +5,13 @@
 ***
 
 ### Quick Links 1:
-![Quick Links 1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/quick-links-1.jpg)
+![Quick Links 1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-1.jpg)
 
 *Version-specific HTML:*
 ```html
 <div class="quick-links opt1">[MINI PAGE PLUGIN HERE]
 <div class="welcome">
 <h1>Welcome back, ##MEMNAME##!</h1>
-<div>Your unspent minimum is: ##STMTCURR_Minimum_Unspent_STMTCURR##</div>
 </div>
 [QUICK LINKS MENU PLUGIN HERE]
 </div>
@@ -21,11 +20,11 @@
 
 `nc-icon-outline users_circle-10`
 
-[Example](https://www.summitparkclub.com/private-home-option3)
+[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=117&ssid=100362&vnf=1)
 ***
 
 ### Quick Links 2:
-![Quick Links 2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/quick-links-2.jpg)
+![Quick Links 2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -37,5 +36,5 @@
 </div>
 ```
 
-[Example](https://www.summitparkclub.com/private-home-option2)
+[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=118&ssid=100363&vnf=1)
 ***
