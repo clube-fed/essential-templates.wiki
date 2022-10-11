@@ -14,7 +14,8 @@ Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/
 ![Header v1a](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-1a.jpg)
 * Left-aligned logo
 * Right-aligned navigation
-* Right-aligned login with icon OR button style. In the login/logout item's sitebuilder properties, place either `nc-icon-glyph ui-1_lock` or `abut` (with Wrap Title box checked) in the Page Title Class field. 
+* Right-aligned login with icon OR button style. In the login/logout item's sitebuilder properties, place either  
+`nc-icon-glyph ui-1_lock` or `abut` (with Wrap Title box checked) in the Page Title Class field. 
 
 *Version-specific HTML:*
 ```html
