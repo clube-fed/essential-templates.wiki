@@ -66,7 +66,7 @@ Etiam ut lectus at augue sagittis sodales id eu metus. Etiam eu magna sollicitud
 ***
 
 ### Course Tour 3:
-![Course Tour v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/course-tour-3.png)
+![Course Tour v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/course-tour-3.jpg)
 
 *Version-specific HTML to place inside Course Tour Dynamic Section:*
 ```html
