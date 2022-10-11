@@ -5,7 +5,7 @@
 ***
 
 ### Login 1:
-![Login v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/login-1.jpg)
+![Login v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -41,7 +41,7 @@
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=17&ssid=100060&vnf=1)
 ***
 ### Login 2:
-![Login v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/login-2.jpg)
+![Login v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -81,7 +81,7 @@
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=18&ssid=100061&vnf=1)
 ***
 ### Login 3:
-![Login v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/login-3.jpg)
+![Login v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-3.jpg)
 
 *Version-specific HTML:*
 
