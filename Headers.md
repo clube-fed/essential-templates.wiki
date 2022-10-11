@@ -34,7 +34,8 @@ Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/
 </header>
 <!-- end header -->
 ```
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=108&ssid=100353&vnf=1)
+[Lock icon Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=108&ssid=100353&vnf=1)  
+[Button style Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=109&ssid=100354&vnf=1)
 ***
 ### Header 2 - Archived:
 ![Header v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-2.jpg)
