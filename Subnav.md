@@ -5,22 +5,22 @@
 ***
 
 ### Subnav 1:
-![Subnav v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/subnav-2.jpg)
+![Subnav v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/subnav-2.jpg)
 
 *Version-specific HTML to place inside Dynamic Section:*
 ```html
 <div class="sub-nav opt1">[MENU UNORDERED LIST PLUGIN HERE]</div>
 ```
 
-[Example](https://www.summitparkclub.com/content-option1)
+[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=112&ssid=100357&vnf=1)
 ***
 
 ### Subnav 2:
-![Subnav v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/subnav-1.jpg)
+![Subnav v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/subnav-1.jpg)
 
 *Version-specific HTML to place inside Dynamic Section:*
 ```html
 <div class="sub-nav opt2 d-none d-lg-block">[MENU UNORDERED LIST PLUGIN HERE]</div>
 ```
 
-[Example](https://www.summitparkclub.com/content-option2)
+[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=113&ssid=100358&vnf=1)
