@@ -3,7 +3,7 @@
 
 **Jump to:**  
 [Basic Scrolling Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album) , [Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery) , 
-[Album 1](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-1) , [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-2) , [Album 3](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-3) , [Album 4](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-4) , [Album 5](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-5)
+[Album 1](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-1) , [Album 2 - Archived](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-2) , [Album 3](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-3) , [Album 4 - Archived](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-4) , [Album 5 - Archived](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-5)
 ***
 
 ### Basic Scrolling Album:
@@ -144,7 +144,7 @@ aBeforeTransition(gallerySettings);
 [Example](https://www.summitparkclub.com/v2022/public-home-option1)
 ***
 
-### Album 2:
+### Album 2 - Archived:
 ![Album 2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-2.jpg)
 
 *Version-specific HTML:*
@@ -283,7 +283,7 @@ aBeforeTransition(gallerySettings);
 [Example](https://www.summitparkclub.com/v2022/public-home-option3)
 ***
 
-### Album 4:
+### Album 4 - Archived:
 ![Album 4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-4.jpg)
 
 *Version-specific HTML:*
@@ -333,7 +333,7 @@ aBeforeTransition(gallerySettings);
 [Example](https://www.summitparkclub.com/public-home-option4)
 ***
 
-### Album 5:
+### Album 5 - Archived:
 ![Album 5](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-5.jpg)
 
 *Version-specific HTML:*
