@@ -7,7 +7,7 @@ Cards, aka Callouts, are leveraging bootstrap's card model.
 ***
 
 ### Cards 1:
-![Cards v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-1.jpg)
+![Cards v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-1.jpg)  
 *Version-specific HTML:*
 ```html
 <div class="card-deck opt1">
@@ -60,7 +60,7 @@ $j( '.card-deck.opt1 .card' ).each( function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=108&ssid=100353&vnf=1)
 ***
 ### Cards 2:
-![Cards v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-2.jpg)
+![Cards v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-2.jpg)  
 *Version-specific HTML:*
 ```html
 <div class="card-deck opt2">
@@ -114,7 +114,7 @@ $j( '.card-deck.opt2 .card' ).each( function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=109&ssid=100354&vnf=1)
 ***
 ### Cards 3:
-![Cards v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-3.jpg)
+![Cards v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-3.jpg)  
 *Version-specific HTML:*
 ```html
 <div class="card-deck opt3">
@@ -171,7 +171,7 @@ $j( '.card-deck.opt3 .card' ).each( function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=110&ssid=100355&vnf=1)
 ***
 ### Cards 4:
-![Cards v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-4.jpg)
+![Cards v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/cards-4.jpg)  
 *Version-specific HTML:*
 ```html
 <div class="card-panels opt4">
