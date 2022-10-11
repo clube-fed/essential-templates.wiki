@@ -93,7 +93,7 @@ $j(this).addClass("totalpages" + totalPagesText);
 ***
 
 ### Album 1:
-![Album 1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-1.jpg)
+![Album 1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -141,7 +141,7 @@ aBeforeTransition(gallerySettings);
 </div>
 ```
 
-[Example](https://www.summitparkclub.com/public-home-option1)
+[Example](https://www.summitparkclub.com/v2022/public-home-option1)
 ***
 
 ### Album 2:
@@ -234,7 +234,7 @@ $j().responsifyPhotoAlbum();
 ***
 
 ### Album 3:
-![Album 3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-3.jpg)
+![Album 3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-3.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -280,7 +280,7 @@ aBeforeTransition(gallerySettings);
 </div>
 ```
 
-[Example](https://www.summitparkclub.com/public-home-option3)
+[Example](https://www.summitparkclub.com/v2022/public-home-option3)
 ***
 
 ### Album 4:
