@@ -1,11 +1,12 @@
 ## Overview:
 For the "view all" link, go to the site nav structure in Sitebuilder, then go to Admin > Main Tools > right-click on Articles > View Module. Copy the URL that opens and paste it as your "view all" URL in whichever of the below layouts you use. Then you can add `&tview=2` to the URL if you want it to land on the Archive tab instead of Current Articles.
 
-**Jump to:** [Articles 1](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-1) , [Articles 2](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-2) , [Articles 3](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-3)
+**Jump to:** [Articles 1](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-1) , [Articles 2](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-2)   
+Archived: [Articles 3](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-3---archived)
 ***
 
 ### Articles 1:
-![Articles v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/articles-1.jpg)
+![Articles v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -14,6 +15,7 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 [ARTICLES PLUGIN HERE]
 <a class="view-all-link" href="default.aspx?p=v35ArticleList&ssid=">Archived News</a>
 </div>
+[MINIPAGE PLUGIN HERE]
 ```
 *Articles - **Item HTML**:*
 ```html
@@ -24,7 +26,7 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 ***
 
 ### Articles 2:
-![Articles v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/articles-2.jpg)
+![Articles v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -47,7 +49,7 @@ For the "view all" link, go to the site nav structure in Sitebuilder, then go to
 [Example](https://www.summitparkclub.com/private-home-option3)
 ***
 
-### Articles 3:
+### Articles 3 - Archived:
 ![Articles v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/articles-3.jpg)
 
 *Version-specific HTML:*
