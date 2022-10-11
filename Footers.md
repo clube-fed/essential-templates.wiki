@@ -25,7 +25,7 @@ Archived: [Footer 1](https://github.com/clube-fed/essential-templates-2020/wiki/
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
 ***
 ### Footer 1A:
-![Footer v1A](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-1a.jpg)
+![Footer v1A](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-1a.jpg)
 
 *Version-specific HTML:*
 ```html
