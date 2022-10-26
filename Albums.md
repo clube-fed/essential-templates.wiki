@@ -8,7 +8,7 @@ Archived: [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/A
 ***
 
 ### Basic Scrolling Album:
-![Basic Scrolling Album](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-scrolling.jpg)
+![Basic Scrolling Album](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-scrolling.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -18,7 +18,7 @@ Archived: [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/A
 ```
 **Photo Album Settings:**
 
-![Basic Scrolling Album Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-scrolling-settings.jpg)
+![Basic Scrolling Album Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-scrolling-settings.jpg)
 
 **Fields to copy/paste:**
 
@@ -46,7 +46,7 @@ Archived: [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/A
 ***
 
 ### Basic Thumbnails Gallery:
-![Basic Thumbnails Gallery](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-thumbs.jpg)
+![Basic Thumbnails Gallery](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-thumbs.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -56,7 +56,7 @@ Archived: [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/A
 ```
 **Photo Album Settings:**
 
-![Basic Thumbnails Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-thumbs-settings.jpg)
+![Basic Thumbnails Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-thumbs-settings.jpg)
 
 **Fields to copy/paste:**
 
@@ -94,7 +94,7 @@ $j(this).addClass("totalpages" + totalPagesText);
 ***
 
 ### Album 1:
-![Album 1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-1.jpg)
+![Album 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -109,7 +109,7 @@ Discover Our Club
 ```
 **Photo Album Settings:**
 
-![Album 1 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album1-settings.jpg)
+![Album 1 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album1-settings.jpg)
 
 **Fields to copy/paste:**
 
@@ -146,7 +146,7 @@ aBeforeTransition(gallerySettings);
 ***
 
 ### Album 2 - Archived:
-![Album 2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-2.jpg)
+![Album 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -156,7 +156,7 @@ aBeforeTransition(gallerySettings);
 ```
 **Photo Album Settings:**
 
-![Album 2 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album2-settings.jpg)
+![Album 2 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album2-settings.jpg)
 
 **Fields to copy/paste:**
 
@@ -235,7 +235,7 @@ $j().responsifyPhotoAlbum();
 ***
 
 ### Album 3:
-![Album 3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-3.jpg)
+![Album 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-3.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -248,7 +248,7 @@ $j().responsifyPhotoAlbum();
 ```
 **Photo Album Settings:**
 
-![Album 3 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album3-settings.jpg)
+![Album 3 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album3-settings.jpg)
 
 **Fields to copy/paste:**
 
@@ -285,7 +285,7 @@ aBeforeTransition(gallerySettings);
 ***
 
 ### Album 4 - Archived:
-![Album 4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-4.jpg)
+![Album 4](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-4.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -298,7 +298,7 @@ aBeforeTransition(gallerySettings);
 ```
 **Photo Album Settings:**
 
-![Album 4 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album4-settings.jpg)
+![Album 4 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album4-settings.jpg)
 
 **Fields to copy/paste:**
 
@@ -335,7 +335,7 @@ aBeforeTransition(gallerySettings);
 ***
 
 ### Album 5 - Archived:
-![Album 5](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-5.jpg)
+![Album 5](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-5.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -348,7 +348,7 @@ aBeforeTransition(gallerySettings);
 ```
 **Photo Album Settings:**
 
-![Album 5 Gallery Settings](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/album5-settings.jpg)
+![Album 5 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album5-settings.jpg)
 
 **Fields to copy/paste:**
 
