@@ -6,7 +6,7 @@ Archived: [Calendar 4](https://github.com/clube-fed/essential-templates-2020/wik
 ***
 
 ### Calendar 1:
-![Calendar v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-1.jpg)
+![Calendar v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -45,7 +45,7 @@ $j('.calendar.opt1 [id$="EventsWrapper"] > a').each(function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=117&ssid=100362&vnf=1)
 ***
 ### Calendar 2:
-![Calendar v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-2.jpg)
+![Calendar v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -86,7 +86,7 @@ $j('.calendar.opt2 [id$="EventsWrapper"] > a').each(function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=118&ssid=100363&vnf=1)
 ***
 ### Calendar 3:
-![Calendar v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-3.jpg)
+![Calendar v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-3.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -126,7 +126,7 @@ $j('.calendar.opt3 [id$="EventsWrapper"] > a').each(function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=119&ssid=100364&vnf=1)
 ***
 ### Calendar 4 - Archived:
-![Calendar v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/calendar-4.jpg)
+![Calendar v4](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/calendar-4.jpg)
 * This layout uses calendar plugin and slick slider
 
 *Version-specific HTML:*
@@ -152,8 +152,8 @@ $j('.calendar.opt3 [id$="EventsWrapper"] > a').each(function(){
 ```
 *Object Plugin JS:*
 ```
-<link rel="stylesheet" type="text/css" href="https://clubessential.s3.amazonaws.com/libs/slick/slick.css"/>
-<script type="text/javascript" src="https://clubessential.s3.amazonaws.com/libs/slick/slick.min.js"></script>
+<link rel="stylesheet" type="text/css" href="https://static.clubessential.com/libs/slick/slick.css"/>
+<script type="text/javascript" src="https://static.clubessential.com/libs/slick/slick.min.js"></script>
 <script>
 $j('.calendar.opt4 [id$="EventsWrapper"] > div[class^="calPlugin"] > .event-wrap').unwrap();
 
