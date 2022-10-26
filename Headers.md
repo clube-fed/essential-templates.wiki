@@ -167,7 +167,7 @@ $j('header.opt4').each(function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=111&ssid=100356&vnf=1)
 ***
 ### Header Utility Bar: 
-![Header Utility Bar](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-utility-bar.jpg)
+![Header Utility Bar](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-utility-bar.jpg)
 * The utility bar can be placed above any header version (per Design Team).
 * Utility bar will sit below the header on mobile, by giving it a flex order of 1.
 
