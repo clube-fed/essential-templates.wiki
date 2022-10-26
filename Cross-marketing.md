@@ -1,5 +1,5 @@
 ### Cross-marketing Panel:
-![Cross-marketing Panel](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/cross-marketing.jpg)
+![Cross-marketing Panel](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/cross-marketing.jpg)
 
 *HTML:*
 ```html
