@@ -10,8 +10,8 @@ Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/
 ***
 
 ### Header 1:
-![Header v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-1.jpg)  
-![Header v1a](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-1a.jpg)
+![Header v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-1.jpg)  
+![Header v1a](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-1a.jpg)
 * Left-aligned logo
 * Right-aligned navigation
 * Login/Logout with icon OR button style. In the Login/Logout item's sitebuilder properties, place either  
@@ -21,7 +21,7 @@ Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/
 ```html
 <header class="opt1">
 <nav class="navbar navbar-expand-xl hideNav">
-<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
+<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
@@ -38,7 +38,7 @@ Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/
 [Button style Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=109&ssid=100354&vnf=1)
 ***
 ### Header 2 - Archived:
-![Header v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-2.jpg)
+![Header v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-2.jpg)
 * Has character separating top nav items.
 * Left-aligned logo
 * Center-aligned navigation
@@ -49,7 +49,7 @@ Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/
 ```html
 <header class="opt2">
 <nav class="navbar navbar-expand-xl hideNav">
-<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
+<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
@@ -74,7 +74,7 @@ $j('header.opt2').each(function(){
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
 ***
 ### Header 3:
-![Header v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-3.jpg)
+![Header v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-3.jpg)
 * Has character separating top nav items.
 * Left-aligned logo
 * Right-aligned navigation
@@ -86,7 +86,7 @@ $j('header.opt2').each(function(){
 ```html
 <header class="opt3">
 <nav class="navbar navbar-expand-xl hideNav">
-<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
+<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
@@ -102,7 +102,7 @@ $j('header.opt2').each(function(){
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=110&ssid=100355&vnf=1)
 ***
 ### Header 4 - Archived:
-![Header v4](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-4.jpg)
+![Header v4](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/header-4.jpg)
 * Left-aligned hamburger menu (menu will flyout to display options)
 * Center-aligned logo
 * Right-aligned member login with icon
@@ -111,7 +111,7 @@ $j('header.opt2').each(function(){
 ```html
 <header class="opt4">
 <nav class="navbar hideNav">
-<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
+<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
@@ -137,7 +137,7 @@ $j('header.opt4').each(function(){
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
 ***
 ### Header 5: 
-![Header v5](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-5.jpg)
+![Header v5](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-5.jpg)
 * Split nav
 * In sitebuilder, create separate folders for left-side nav items and right-side nav items.
 * Logo is always centered on page.
@@ -147,7 +147,7 @@ $j('header.opt4').each(function(){
 ```html
 <header class="opt5">
 <nav class="navbar navbar-expand-xl hideNav">
-<a class="navbar-brand" tabindex="-1" href="[LINK TO HOME PAGE]"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
+<a class="navbar-brand" tabindex="-1" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
@@ -155,7 +155,7 @@ $j('header.opt4').each(function(){
 </button>
 <div class="collapse navbar-collapse" id="navbarSupportedContent">
 <div class="left-menu">[LEFT SIDE MENU PLUGIN HERE]</div>
-<div class="logo-container"><a href="[LINK TO HOME PAGE]"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo_emblem.svg" alt="Club logo"></a></div>
+<div class="logo-container"><a href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo_emblem.svg" alt="Club logo"></a></div>
 <div class="right-menu">[RIGHT SIDE MENU PLUGIN HERE]</div>
 </div>
 <!-- end navbar-collapse -->
