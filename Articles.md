@@ -6,7 +6,7 @@ Archived: [Articles 3](https://github.com/clube-fed/essential-templates-2020/wik
 ***
 
 ### Articles 1:
-![Articles v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-1.jpg)
+![Articles v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -26,7 +26,7 @@ Archived: [Articles 3](https://github.com/clube-fed/essential-templates-2020/wik
 ***
 
 ### Articles 2:
-![Articles v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-2.jpg)
+![Articles v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -50,7 +50,7 @@ Archived: [Articles 3](https://github.com/clube-fed/essential-templates-2020/wik
 ***
 
 ### Articles 3 - Archived:
-![Articles v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/articles-3.jpg)
+![Articles v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/articles-3.jpg)
 
 *Version-specific HTML:*
 ```html
