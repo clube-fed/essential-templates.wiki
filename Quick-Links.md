@@ -5,7 +5,7 @@
 ***
 
 ### Quick Links 1:
-![Quick Links 1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-1.jpg)
+![Quick Links 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -24,7 +24,7 @@
 ***
 
 ### Quick Links 2:
-![Quick Links 2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-2.jpg)
+![Quick Links 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-2.jpg)
 
 *Version-specific HTML:*
 ```html
