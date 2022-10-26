@@ -5,14 +5,14 @@
 ***
 
 ### Login 1:
-![Login v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-1.jpg)
+![Login v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-1.jpg)
 
 *Version-specific HTML:*
 ```html
 <div id="login-bg" class="login opt1">
 <div class="login-bg-img">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-wrap">
-<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
 <div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-inputs">[LOGIN PLUGIN HERE]</div>
 </div>
@@ -41,14 +41,14 @@
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=114&ssid=100359&vnf=1)
 ***
 ### Login 2:
-![Login v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-2.jpg)
+![Login v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-2.jpg)
 
 *Version-specific HTML:*
 ```html
 <div id="login-bg" class="login opt2">
 <div class="login-left">
 <div class="login-wrap">
-<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
 <div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-inputs">[LOGIN PLUGIN HERE]</div>
 </div>
@@ -81,7 +81,7 @@
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=115&ssid=100360&vnf=1)
 ***
 ### Login 3:
-![Login v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-3.jpg)
+![Login v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-3.jpg)
 
 *Version-specific HTML:*
 
@@ -90,7 +90,7 @@
 <div id="login-bg" class="login opt3 justify-content-lg-start">
 <div class="login-left">
 <div class="login-wrap">
-<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://d2nfzhdjx5k7v7.cloudfront.net/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/login_logo_white.png" border="0" alt="Club logo"></a></div>
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/login_logo_white.png" border="0" alt="Club logo"></a></div>
 <div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
 <div class="login-inputs">[LOGIN PLUGIN HERE]</div>
 </div>
