@@ -8,7 +8,7 @@ Archived: [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/
 ***
 
 ### Course Tour 1 - Archived:
-![Course Tour v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-1.png)
+![Course Tour v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-1.png)
 
 *Version-specific HTML to place inside Course Tour Dynamic Section:*
 ```html
@@ -39,7 +39,7 @@ Archived: [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/
 ***
 
 ### Course Tour 2 - Archived:
-![Course Tour v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-2.png)
+![Course Tour v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/course-tour-2.png)
 
 *Version-specific HTML to place inside Course Tour Dynamic Section:*
 ```html
@@ -66,7 +66,7 @@ Etiam ut lectus at augue sagittis sodales id eu metus. Etiam eu magna sollicitud
 ***
 
 ### Course Tour 3:
-![Course Tour v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/course-tour-3.jpg)
+![Course Tour v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/course-tour-3.jpg)
 
 *Version-specific HTML to place inside Course Tour Dynamic Section:*
 ```html
