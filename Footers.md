@@ -6,7 +6,7 @@ Archived: [Footer 1](https://github.com/clube-fed/essential-templates-2020/wiki/
 ***
 
 ### Footer 1 - Archived:
-![Footer v1](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-1.jpg)
+![Footer v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -25,7 +25,7 @@ Archived: [Footer 1](https://github.com/clube-fed/essential-templates-2020/wiki/
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=10&ssid=100053&vnf=1)
 ***
 ### Footer 1A:
-![Footer v1A](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-1a.jpg)
+![Footer v1A](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-1a.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -43,7 +43,7 @@ Archived: [Footer 1](https://github.com/clube-fed/essential-templates-2020/wiki/
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=110&ssid=100355&vnf=1)
 ***
 ### Footer 2 - Archived:
-![Footer v2](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-2.jpg)
+![Footer v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/footer-2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -62,7 +62,7 @@ Archived: [Footer 1](https://github.com/clube-fed/essential-templates-2020/wiki/
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=11&ssid=100054&vnf=1)
 ***
 ### Footer 3:
-![Footer v3](https://clubessential.s3.us-east-1.amazonaws.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-3.jpg)
+![Footer v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-3.jpg)
 
 *Version-specific HTML:*
 ```html
