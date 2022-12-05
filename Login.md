@@ -1,7 +1,10 @@
 ## Overview:
 
+**Jump to:**
+| Login 1  | Login 2 | Login 3 |
+| ------------- | ------------- | ------------- |
+|[![Login v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-1)|[![Login v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-2)|[![Login v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-3)|
 
-**Jump to:** [Login 1](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-1) , [Login 2](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-2) , [Login 3](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-3)
 ***
 
 ### Login 1:
