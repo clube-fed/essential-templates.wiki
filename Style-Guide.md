@@ -1,4 +1,6 @@
 ## Overview:
+**Roger has graciously put together a Style Guide generator for the team. If you'd like to use that, it is located [here](https://clubessential.s3.us-east-1.amazonaws.com/sites/A_Master/library/css/rhClub_css/OneStop/index.html#oneGuide). Otherwise, proceed below.**
+
 Copy the below html and paste it into the page html of your Style Guide page. Then add the four plugins at the bottom (two photo albums, accordion, and tabstrip) and customize all of the placeholders with your site specific style attributes.
 
 For the two photo album demos, see [Basic Scroll Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album) and [Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery) for the code within the plugins.
