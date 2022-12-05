@@ -1,5 +1,8 @@
 ## Overview:
-**Roger has graciously put together a Style Guide generator for the team. If you'd like to use that, it is located [here](https://clubessential.s3.us-east-1.amazonaws.com/sites/A_Master/library/css/rhClub_css/OneStop/index.html#oneGuide). Otherwise, proceed below.**
+Roger has graciously put together a Style Guide generator for the team. If you'd like to use that, it is located [here](https://clubessential.s3.us-east-1.amazonaws.com/sites/A_Master/library/css/rhClub_css/OneStop/index.html#oneGuide). Roger's description of the generator as of 12/5/22: "Simple Settings at the top will let you add or remove secondary buttons, the icons list and the prerendered accordion/tabstrip. Choosing yes for the accords will swap those parts out with a PluginHere text you can double click and insert template on (Also removes the extra styles needed for the prerendered since if you're adding in the plugin they will just make the page more cluttered). Added in Albums section. Changed images back to the Square Default while adding in 5 preset items by default that appear on almost all builds (Pub Banner, Banner, Quicklinks, Login, and Events) with generic sizes. Cleaned up the JS some to work better with the essential templates as well."
+
+If not using the generated style guide described above, please proceed below.
+***
 
 Copy the below html and paste it into the page html of your Style Guide page. Then add the four plugins at the bottom (two photo albums, accordion, and tabstrip) and customize all of the placeholders with your site specific style attributes.
 
