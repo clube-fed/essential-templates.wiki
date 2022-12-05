@@ -5,8 +5,12 @@
 
 **Resource links:** [Bootstrap 4.3 Navbar](https://getbootstrap.com/docs/4.3/components/navbar/)
 
-**Jump to:** [Header 1](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-1) , [Header 3](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-3) , [Header 5](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-5)  
-Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-2---archived) , [Header 4](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-4---archived) , 
+**Jump to:** 
+|Header 1|Header 1a|Header 3|Header 5|
+| ------------- | ------------- | ------------- | ------------- |
+|[![Header 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-1)|[![Header 1a](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-1a.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-1)|[![Header 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-3)|[![Header 5](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-5.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-5)|
+
+Archived: [Header 2](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-2---archived) , [Header 4](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-4---archived) 
 ***
 
 ### Header 1:
