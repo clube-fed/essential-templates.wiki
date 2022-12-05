@@ -1,7 +1,11 @@
 ## Overview:
 
 
-**Jump to:** [Calendar 1](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-1) , [Calendar 2](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-2) , [Calendar 3](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-3)  
+**Jump to:** 
+|Calendar 1|Calendar 2|Calendar 3|
+| ------------- | ------------- | ------------- |
+|[![Calendar 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-1)|[![Calendar 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-2)|[![Calendar 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-3)|
+ 
 Archived: [Calendar 4](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-4---archived)
 ***
 
