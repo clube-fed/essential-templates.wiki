@@ -70,6 +70,7 @@ Archived: [Articles 3](https://github.com/clube-fed/essential-templates-2020/wik
 <div class="article-info">
 <div class="article-postdate">Posted ##POSTDATE##</div>
 <div class="article-subject">##SUBJECT##</div>
+<div class="article-image-link-url" aria-hidden="true" style="display:none;">##IMAGEURL##</div>
 <div class="article-cta"><span class="nc-icon-outline arrows-1_circle-right-37"></span></div>
 </div>
 </a>
