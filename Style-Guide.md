@@ -34,7 +34,7 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
     .single-style > div:first-child{ width: 60%; padding-right: 30px;  }
     .single-style > div:last-child{ width: 35%; padding-left: 30px; border-left: 1px solid #DDD; }
     .guide-colors{ text-align: center; font-size: 0; }
-    .guide-color{ display: inline-block; vertical-align: top; margin: 15px 5px; font-size: 16px; text-align: center;}
+    .guide-color{ display: inline-block; vertical-align: top; margin: 15px 5px; font-size: 16px; text-align: center;text-transform: uppercase;font-weight: 600;letter-spacing: 1px;}
     .guide-color > div:first-child{ min-width: 115px; height: 90px; border: 2px solid #DDD; border-bottom: 0; }
     .guide-color > div:last-child{ padding: 15px; border: 2px solid #DDD; border-top: 0; }
     .example_image{width:510px;height:260px;margin:0 auto;position:relative;background:rgba(0,0,0,0.5);border:5px solid #F0F0F0}
