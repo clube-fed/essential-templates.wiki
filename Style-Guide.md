@@ -243,10 +243,15 @@ Any link placed inside the table will be given the appropriate button style.</p>
 <div><span class="nc-icon-outline shopping_receipt"></span><code>&lt;span class="nc-icon-outline shopping_receipt"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-outline ui-1_calendar-60"></span><code>&lt;span class="nc-icon-outline ui-1_calendar-60"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-outline ui-1_lock"></span><code>&lt;span class="nc-icon-outline ui-1_lock"&gt;&lt;/span&gt;</code></div>
+<div><span class="nc-icon-glyph location_pin"></span><code>&lt;span class="nc-icon-glyph location_pin"&gt;&lt;/span&gt;</code></div>
+<div><span class="nc-icon-glyph ui-3_phone"></span><code>&lt;span class="nc-icon-glyph ui-3_phone"&gt;&lt;/span&gt;</code></div>
+<div><span class="nc-icon-glyph ui-1_email-85"></span><code>&lt;span class="nc-icon-glyph ui-1_email-85"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-glyph social-1_logo-facebook"></span><code>&lt;span class="nc-icon-glyph social-1_logo-facebook"&gt;&lt;/span&gt;</code></div>
+<div><span class="nc-icon-glyph social-1_logo-fb-simple"></span><code>&lt;span class="nc-icon-glyph social-1_logo-fb-simple"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-glyph social-1_logo-instagram"></span><code>&lt;span class="nc-icon-glyph social-1_logo-instagram"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-glyph social-1_logo-linkedin"></span><code>&lt;span class="nc-icon-glyph social-1_logo-linkedin"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-glyph social-1_logo-twitter"></span><code>&lt;span class="nc-icon-glyph social-1_logo-twitter"&gt;&lt;/span&gt;</code></div>
+<div><span class="nc-icon-glyph social-1_logo-youtube"></span><code>&lt;span class="nc-icon-glyph social-1_logo-youtube"&gt;&lt;/span&gt;</code></div>
 </section>
 <!-- End Icons Block -->
 <!-- Accordion Block -->
