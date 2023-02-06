@@ -239,6 +239,7 @@ Any link placed inside the table will be given the appropriate button style.</p>
 <section class="guide-section guide-icons">
 <div><span class="nc-icon-outline users_circle-10"></span><code>&lt;span class="nc-icon-outline users_circle-10"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-outline users_badge-13"></span><code>&lt;span class="nc-icon-outline users_badge-13"&gt;&lt;/span&gt;</code></div>
+<div><span class="nc-icon-outline food_cutlery-77"></span><code>&lt;span class="nc-icon-outline food_cutlery-77"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-outline sport_golf"></span><code>&lt;span class="nc-icon-outline sport_golf"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-outline shopping_receipt"></span><code>&lt;span class="nc-icon-outline shopping_receipt"&gt;&lt;/span&gt;</code></div>
 <div><span class="nc-icon-outline ui-1_calendar-60"></span><code>&lt;span class="nc-icon-outline ui-1_calendar-60"&gt;&lt;/span&gt;</code></div>
