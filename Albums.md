@@ -103,7 +103,7 @@ $j(this).addClass("totalpages" + totalPagesText);
 *Autosize Icons CSS (Can add to Object Plugin):*
 ```css
 .thumbs-album-thumb {
-  padding-bottom: 56.25%; // Adjust to your needed size
+  padding-bottom: 56.25%; /* Adjust to your needed size */
   position: relative; height: 0; background-size: cover; background-position: 50% 50%; overflow: hidden;
 }
 .thumbs-album-thumb img { opacity: 0; display: block; position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; }
