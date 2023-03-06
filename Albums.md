@@ -94,13 +94,13 @@ $j(this).addClass("totalpages" + totalPagesText);
 
 [Example](https://www.summitparkclub.com/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
 
-*Autosize Icons Thumbnail HTML:*
+*Autosize Thumbnails HTML:*
 ```html
 ##STARTTHUMBLINK##
 <div class="thumbs-album-thumb" style="background-image:url(##IMAGEPATH##);">##LIGHTBOXIMAGE##</div>
 ##ENDTHUMBLINK##
 ```
-*Autosize Icons CSS (Can add to Object Plugin):*
+*Autosize Thumbnails CSS (Can add to Object Plugin):*
 ```css
 .thumbs-album-thumb {
   padding-bottom: 56.25%; /* Adjust to your needed size */
