@@ -27,6 +27,16 @@ Archived: [Articles 3](https://github.com/clube-fed/essential-templates-2020/wik
 <div class="article-date">Posted ##POSTDATE##</div>
 ```
 [Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=21&ssid=100064&vnf=1)
+
+*Two Column HTML*
+```html
+<div class="container-fluid two-column">
+<div class="row">
+<div class="col-lg-9">Calendar</div>
+<div class="col-lg-3">Articles</div>
+</div>
+</div>
+```
 ***
 
 ### Articles 2:
