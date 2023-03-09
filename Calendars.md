@@ -48,15 +48,6 @@ $j('.calendar.opt1 [id$="EventsWrapper"] > a').each(function(){
 ```
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=117&ssid=100362&vnf=1)
 
-*Two Column HTML*
-```html
-<div class="container-fluid two-column">
-<div class="row">
-<div class="col-lg-9">Calendar</div>
-<div class="col-lg-3">Articles</div>
-</div>
-</div>
-```
 ***
 ### Calendar 2:
 ![Calendar v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-2.jpg)
@@ -98,6 +89,16 @@ $j('.calendar.opt2 [id$="EventsWrapper"] > a').each(function(){
 });
 ```
 [Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=118&ssid=100363&vnf=1)
+
+*Two Column HTML*
+```html
+<div class="container-fluid two-column">
+<div class="row">
+<div class="col-lg-9">Calendar</div>
+<div class="col-lg-3">Articles</div>
+</div>
+</div>
+```
 ***
 ### Calendar 3:
 ![Calendar v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-3.jpg)
