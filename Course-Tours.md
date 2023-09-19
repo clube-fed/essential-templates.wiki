@@ -3,6 +3,10 @@ Below are examples of course tours.
 
 **Note:** These are not typically options for Essential sites, and only used on Premier and Platinum sites.
 
+**Jump to:** 
+|Course Tour 3|
+| ------------- |
+|[![Course Tour 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/course-tour-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-3)|
 **Jump to:** [Course Tour 3](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-3)  
 Archived: [Course Tour 1](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-1---archived) , [Course Tour 2](https://github.com/clube-fed/essential-templates-2020/wiki/Course-Tours#course-tour-2---archived)
 ***
