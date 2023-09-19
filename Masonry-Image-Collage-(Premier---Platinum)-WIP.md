@@ -1,5 +1,3 @@
-# Masonry Collage (Premier + Platinum)
-
 ![collage](https://github.com/clube-fed/essential-templates-2020/assets/117372265/99fc7980-8d5c-4d33-aa6e-5ca37cf314bd)
 
 
