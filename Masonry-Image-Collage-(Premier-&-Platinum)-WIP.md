@@ -79,8 +79,23 @@ This example has content blended in, but it needs to be of a certain size or it 
 
 
 # Example 3 (Carousel Album Fixed Amount)
+![collage3](https://github.com/clube-fed/essential-templates-2020/assets/117372265/ce3650ce-7fc1-4d1b-a3b9-68adbee3ae68)
 
 This is an example of a Carousel Album using a fixed amount of images (16 in this case) to achieve a offset look.
+
+* You will want to make sure that for Columns and Thumbs you have All selected as the option so all Thumbnails are displayed on page. Pagination will break the layout.
+
+* Can restrict images beyond a certain count using CSS / JS as a fallback (Images will still load in initially obviously but they will not break the layout at least) IE for Items beyond 16 which is the example amount:
+
+**CSS:**
+```html
+.carousel .grid-item:nth-child(n+17){ display: none; }
+```
+**JS (OnPluginLoadFinish):**
+```html
+$j('.carousel .grid-item:nth-child(n+17)').remove();
+```
+* Several wrapping items are intentional (image-collage top level, image-grid + grid internal). In order to allow padding and backgrounds if needed without breaking the setup for the JS which is centered around the carousel portion of the album. You can easily remove these if you don't need them, the important parts are tied to the top most parent image-collage.
 
 **Required HTML:**
 ```html
@@ -91,6 +106,28 @@ ALBUM GOES HERE
 
 **Required CSS:**
 ```html
+.image-collage{ position: relative; max-width: 1400px; margin: 0 auto; }
+.image-collage .photoPluginWrapper {
+  padding: 0 !important;
+  height: auto !important;
+  width: 100% !important;
+  min-height: 1px !important; }
+.image-collage .photoGalleryThumbPageDiv{ position: relative !important; }
+.image-collage .carousel{ opacity: 0; }
+.image-collage .carousel[style*="height"]{ opacity: 1; }
+.image-collage .grid-item, .image-collage .grid-sizer { width: 25%; float: left; }
+.image-collage .grid-item{
+  padding-bottom: 50%; border: 5px solid #fff;
+  position: relative; height: 0; background-size: cover; background-position: 50% 50%; overflow: hidden;
+}
+.image-collage .grid-item:nth-child(1), .image-collage .grid-item:nth-child(3), 
+.image-collage .grid-item:nth-child(7), .image-collage .grid-item:nth-child(8),
+.image-collage .grid-item:nth-child(10), .image-collage .grid-item:nth-child(12),
+.image-collage .grid-item:nth-child(15), .image-collage .grid-item:nth-child(16){ padding-bottom: 25%; }
+.image-collage .grid-item img { opacity: 0; display: block; position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; }
+@media (max-width: 700px) {
+  .grid-item, .grid-sizer { width: 50%; padding-bottom: 40% !important; }
+}
 ```
 
 **Required OnPluginLoadFinish:**
