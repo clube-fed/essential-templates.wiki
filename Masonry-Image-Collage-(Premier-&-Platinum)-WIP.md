@@ -32,10 +32,29 @@ $j(window).bind("load", function() {
 </script>
 ```
 
-# Example 1
+# Example 1 | [Demo Link](https://www.ceclients.com/sites/TheVintageClub23/default.aspx?p=dynamicmodule&pageid=393040&ssid=314948&vnf=1)
 ![collage1](https://github.com/clube-fed/essential-templates-2020/assets/117372265/a887b213-e326-47db-91dc-216342dcc836)
 
 This example has content blended in, but it needs to be of a certain size or it will break. I'd recommend having minimum padding on the content so as to give as much space as possible for autosizing to work. This example also has several grid items being hidden at different breakpoints to maintain a reasonable size since it does contain text.
+
+
+**Required Scripts:**
+```html
+<script type="text/javascript" language="javascript" src="https://static.clubessential.com/sites/A_Master/library/css/rhClub_css/Wiki/masonry.min.js">
+<script>
+$j(window).bind("load", function() {
+  /* Image Masonry */
+  if($j('.image-collage .grid-item')[0]){
+    var elem = document.querySelector('.grid');
+    var msnry = new Masonry( elem, {
+      // options
+      columnWidth: '.image-collage .grid-sizer',
+      itemSelector: '.image-collage .grid-item'
+    });
+  }
+});
+</script>
+```
 
 **Required CSS:**
 ```html
@@ -69,12 +88,79 @@ This example has content blended in, but it needs to be of a certain size or it 
 
 **Required HTML:**
 ```html
+<div class="image-collage">
+<div class="grid">
+<div class="grid-sizer"></div>
+<div class="grid-gutter"></div>
+<div class="grid-item grid-item--width2 content">Minipage</div>
+<div class="grid-item grid-item--width2 hide-first">Minipage</div>
+<div class="grid-item hide-first">Minipage</div>
+<div class="grid-item hide-second">Minipage</div>
+<div class="grid-item hide-second">Minipage</div>
+<div class="grid-item grid-item--width2">Minipage</div>
+</div>
+</div>
 ```
 
 ***
 
-# Example 2
+# Example 2 | [Demo Link](https://clubpelicanbay.com/default.aspx?p=dynamicmodule&pageid=30&ssid=100053&vnf=1)
 ![collage2](https://github.com/clube-fed/essential-templates-2020/assets/117372265/2bc2eb95-155e-427f-813f-8417628549b2)
+
+**Required Scripts:**
+```html
+<script type="text/javascript" language="javascript" src="https://static.clubessential.com/sites/A_Master/library/css/rhClub_css/Wiki/masonry.min.js">
+<script>
+$j(window).bind("load", function() {
+  /* Image Masonry */
+  if($j('.image-collage .grid-item')[0]){
+    var elem = document.querySelector('.grid');
+    var msnry = new Masonry( elem, {
+      // options
+      columnWidth: '.image-collage .grid-sizer',
+      itemSelector: '.image-collage .grid-item'
+    });
+  }
+});
+</script>
+```
+
+**Required CSS:**
+```html
+.image-collage{ width: 100%; max-width: 1630px; overflow: hidden; padding: 100px 15px; margin: 0 auto; }
+@media (max-width: 1400px) {
+  .image-collage{ padding: 80px 15px; } 
+}
+@media (max-width: 1200px) {
+  .image-collage{ padding: 60px 15px; } 
+}
+@media (max-width: 1000px) {
+  .image-collage{ padding: 40px 15px; } 
+}
+@media (max-width: 700px) {
+  .image-collage{ padding: 15px; } 
+}
+.image-collage .mpContent img{ width: 100%; }
+.image-collage .clickToEditDiv{ position: absolute; top: 0; left: 0; }
+.image-collage .grid-item, .image-collage .grid-sizer{ width: 25%; position: relative; min-height: 20px; }
+.image-collage .grid-item--width2{ width: 50%; }
+.image-collage .grid-item .mpContent:after{ content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; border: 5px solid #fff; }
+```
+
+**Required HTML:**
+```html
+<div class="image-collage">
+<div class="grid">
+<div class="grid-sizer"></div>
+<div class="grid-gutter"></div>
+<div class="grid-item grid-item--width2">Minipage</div>
+<div class="grid-item">Minipage</div>
+<div class="grid-item">Minipage</div>
+<div class="grid-item">Minipage</div>
+<div class="grid-item grid-item--width2">Minipage</div>
+</div>
+</div>
+```
 
 ***
 
