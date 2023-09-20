@@ -74,11 +74,15 @@ This example has content blended in, but it needs to be of a certain size or it 
 **Required HTML:**
 ```html
 ```
+
+***
+
 # Example 2
 ![collage2](https://github.com/clube-fed/essential-templates-2020/assets/117372265/2bc2eb95-155e-427f-813f-8417628549b2)
 
+***
 
-# Example 3 (Carousel Album Fixed Amount)
+# Example 3 (Carousel Album Fixed Amount): [Demo Link](https://www.ironoaksaz.com/default.aspx?p=dynamicmodule&pageid=242&ssid=100340&vnf=1)
 ![collage3](https://github.com/clube-fed/essential-templates-2020/assets/117372265/ce3650ce-7fc1-4d1b-a3b9-68adbee3ae68)
 
 This is an example of a Carousel Album using a fixed amount of images (16 in this case) to achieve a offset look.
@@ -89,17 +93,17 @@ This is an example of a Carousel Album using a fixed amount of images (16 in thi
 
 **CSS:**
 ```html
-.carousel .grid-item:nth-child(n+17){ display: none; }
+.image-collage .grid-item:nth-child(n+17){ display: none; }
 ```
 **JS (OnPluginLoadFinish):**
 ```html
-$j('.carousel .grid-item:nth-child(n+17)').remove();
+$j('.image-collage .grid-item:nth-child(n+17)').remove();
 ```
 * Several wrapping items are intentional (image-collage top level, image-grid + grid internal). In order to allow padding and backgrounds if needed without breaking the setup for the JS which is centered around the carousel portion of the album. You can easily remove these if you don't need them, the important parts are tied to the top most parent image-collage.
 
 **Required HTML:**
 ```html
-<div class="image-collage album">
+<div class="image-collage">
 ALBUM GOES HERE
 </div>
 ```
@@ -132,9 +136,9 @@ ALBUM GOES HERE
 
 **Required OnPluginLoadFinish:**
 ```html
-if($j('.grid-item')[0]){
-	var elem = document.querySelector('.carousel');
-	var msnry = new Masonry( elem, { itemSelector: '.grid-item', percentPosition: true });
+if($j('.image-collage .grid-item')[0]){
+	var elem = document.querySelector('.image-collage .carousel');
+	var msnry = new Masonry( elem, { itemSelector: '.image-collage .grid-item', percentPosition: true });
 }
 ```
   
@@ -154,5 +158,7 @@ if($j('.grid-item')[0]){
 ```html
 <div class="grid-item" style="background-image:url(##IMAGEPATH##);">##LIGHTBOXIMAGE##</div>
 ```
+
+***
 
 # Example 4 ( Carousel Album Variable Amount)
