@@ -20,12 +20,12 @@ Using Masonry takes a bit of prep-work but afterwards it makes dealing with the 
 <script>
 $j(window).bind("load", function() {
   /* Image Masonry */
-  if($j('.grid-item')[0]){
-    var elem = document.querySelector('.grid');
+  if($j('.image-collage .grid-item')[0]){
+    var elem = document.querySelector('.image-collage .grid');
     var msnry = new Masonry( elem, {
       // options
-      columnWidth: '.grid-sizer',
-      itemSelector: '.grid-item'
+      columnWidth: '.image-collage .grid-sizer',
+      itemSelector: '.image-collage .grid-item'
     });
   }
 });
@@ -41,33 +41,29 @@ This example has content blended in, but it needs to be of a certain size or it 
 ```html
 .image-collage .mpContent img{ width: 100%; }
 .image-collage .clickToEditDiv{ position: absolute; top: 0; left: 0; }
-.grid-item, .grid-sizer{ width: 25%; position: relative; min-height: 20px; }
-.grid-item .mpContent:after { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; border: 1px solid #fff; }
-.grid-item--width2{ width: 50%; }
-.grid-item.content{
-	img{ width: 100%; }
-	.mpContent{
-		position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-		max-width: 470px; margin: 0 auto; padding: 45px 15px;
-		display: flex;
-		flex-wrap: wrap;
-		flex-direction: column;
-		justify-content: center; 
-	}
+.image-collage .grid-item, .image-collage .grid-sizer{ width: 25%; position: relative; min-height: 20px; }
+.image-collage .grid-item .mpContent:after { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; border: 1px solid #fff; }
+.image-collage .grid-item--width2{ width: 50%; }
+.image-collage .grid-item.content img{ width: 100%; }
+.image-collage .grid-item.content .mpContent{
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  max-width: 470px; margin: 0 auto; padding: 45px 15px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center; 
 }
 @media(max-width: 1099px){
-	.grid-item, .grid-sizer{ width: 33.333333333333333%; }
-	.grid-item--width2{ width: 66.666666666666666%; }
-	.grid-item.hide-first{ display: none; }
+	.image-collage .grid-item, .image-collage .grid-sizer{ width: 33.333333333333333%; }
+	.image-collage .grid-item--width2{ width: 66.666666666666666%; }
+	.image-collage .grid-item.hide-first{ display: none; }
 }
 @media(max-width: 800px){
-	.grid-item, .grid-sizer{ width: 50%; }
-	.grid-item--width2{ width: 100%; }
-	.grid-item.hide-second{ display: none; }
-	.grid-item.content{
-		img{ display: none; }
-		.mpContent{ position: relative; } 
-	}
+	.image-collage .grid-item, .grid-sizer{ width: 50%; }
+	.image-collage .grid-item--width2{ width: 100%; }
+	.image-collage .grid-item.hide-second{ display: none; }
+	.image-collage .grid-item.content img{ display: none; }
+	.image-collage .grid-item.content .mpContent{ position: relative; }
 }
 ```
 
@@ -130,8 +126,13 @@ ALBUM GOES HERE
 .image-collage .grid-item:nth-child(15), .image-collage .grid-item:nth-child(16){ padding-bottom: 25%; }
 .image-collage .grid-item img { opacity: 0; display: block; position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; }
 @media (max-width: 700px) {
-  .grid-item, .grid-sizer { width: 50%; padding-bottom: 40% !important; }
+  .image-collage .grid-item, .image-collage .grid-sizer { width: 50%; padding-bottom: 40% !important; }
 }
+```
+
+**Required General Scripts:**
+```html
+<script type="text/javascript" language="javascript" src="https://static.clubessential.com/sites/A_Master/library/css/rhClub_css/Wiki/masonry.min.js">
 ```
 
 **Required OnPluginLoadFinish:**
