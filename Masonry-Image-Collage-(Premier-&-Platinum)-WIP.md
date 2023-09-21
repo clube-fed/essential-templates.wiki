@@ -1,6 +1,5 @@
 ![collage](https://github.com/clube-fed/essential-templates-2020/assets/117372265/99fc7980-8d5c-4d33-aa6e-5ca37cf314bd)
 
-
 Using Masonry takes a bit of prep-work but afterwards it makes dealing with the weird Collage setups a lot easier. General setup is using minipages, but it can also work with a Carousel Photo Album.
 
 **Somethings to keep in mind:**
@@ -181,7 +180,7 @@ This is an example of a Carousel Album using a fixed amount of images (16 in thi
 ```html
 $j('.image-collage .grid-item:nth-child(n+17)').remove();
 ```
-* Several wrapping items are intentional (image-collage top level, image-grid + grid internal). In order to allow padding and backgrounds if needed without breaking the setup for the JS which is centered around the carousel portion of the album. You can easily remove these if you don't need them, the important parts are tied to the top most parent image-collage.
+* Several wrapping items are intentional (image-collage top level, image-grid + grid internal). In order to allow padding and backgrounds if needed without breaking the setup for the JS which is centered around the carousel portion of the album and the top most parent image-collage. You can easily remove the others if you don't need them.
 
 **Required HTML:**
 ```html
@@ -248,4 +247,60 @@ if($j('.image-collage .grid-item')[0]){
 
 ***
 
-# Example 4 ( Carousel Album Variable Amount)
+# Example 4 ( Carousel Album Variable Amount) | [Demo Link](https://www.ironoaksaz.com/default.aspx?p=dynamicmodule&pageid=243&ssid=100341&vnf=1)
+![collage4](https://github.com/clube-fed/essential-templates-2020/assets/117372265/e7870513-c11f-4dad-bf94-b39b5e023202)
+
+So what happens when you have a bunch of different images that don't really fit together but the client wants them laid out on the page? Using an album and letting Masonry do the work is the easiest way I've found. 
+
+This is basically the same as the previous Album setup, but it does nothing to restrict the amount or size of images. The downside is the jagged bottom. You may also want to consider a cap when it breaks down to mobile level to save some screen space:
+**CSS (Change 17 to whatever amount you want +1 IE: for 16 it is 17, for 20 its 21, etc.:**
+```html
+.image-collage .grid-item:nth-child(n+17){ display: none; }
+```
+
+**Required HTML:**
+```html
+<div class="image-collage">
+ALBUM GOES HERE
+</div>
+```
+
+**Required CSS:**
+```html
+.image-collage, .image-collage.album2 > div{ display: block; }
+.image-collage .grid-item, .image-collage .grid-sizer { width: 25%; float: left; }
+.image-collage .carousel .grid-item{ border: 5px solid #fff; background-size: cover; background-position: 50% 50%; overflow: hidden; }
+@media (max-width: 700px) {
+  .image-collage.album .grid-item, .image-collage.album .grid-sizer { width: 50%; }
+}
+```
+
+**Required General Scripts:**
+```html
+<script type="text/javascript" language="javascript" src="https://static.clubessential.com/sites/A_Master/library/css/rhClub_css/Wiki/masonry.min.js">
+```
+
+**Required OnPluginLoadFinish:**
+```html
+if($j('.image-collage .grid-item')[0]){
+	var elem = document.querySelector('.image-collage .carousel');
+	var msnry = new Masonry( elem, { itemSelector: '.image-collage .grid-item', percentPosition: true });
+}
+```
+  
+**Required Image Plugin HTML Layout:**
+```html
+<h1 style="text-align: center;">Title Goes Here</h1>
+<div class="image-grid">
+<div class="grid">
+<div class="grid-sizer"></div>
+<div class="grid-gutter"></div>
+##THUMBSTABLE##</div>
+</div>
+<div class="thumbs-arrows-wrap" data-uw-styling-context="true">##PREVIOUSIMAGE####CURRENTIMAGENUMBER## of ##TOTALIMAGESCOUNT####NEXTIMAGE##</div>
+```
+
+**Required Thumbnails HTML Template:**
+```html
+<div class="grid-item" style="background-image:url(##IMAGEPATH##);">##LIGHTBOXIMAGE##</div>
+```
