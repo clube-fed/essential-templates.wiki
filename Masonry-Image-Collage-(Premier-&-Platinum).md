@@ -31,7 +31,7 @@ $j(window).bind("load", function() {
 </script>
 ```
 
-# Example 1 | [Demo Link](https://www.ceclients.com/sites/TheVintageClub23/default.aspx?p=dynamicmodule&pageid=393040&ssid=314948&vnf=1)
+# [Example 1 | Demo Link](https://www.ceclients.com/sites/TheVintageClub23/default.aspx?p=dynamicmodule&pageid=393040&ssid=314948&vnf=1)
 ![collage1](https://github.com/clube-fed/essential-templates-2020/assets/117372265/a887b213-e326-47db-91dc-216342dcc836)
 
 This example has content blended in, but it needs to be of a certain size or it will break. I'd recommend having minimum padding on the content so as to give as much space as possible for autosizing to work. This example also has several grid items being hidden at different breakpoints to maintain a reasonable size since it does contain text.
@@ -103,7 +103,7 @@ $j(window).bind("load", function() {
 
 ***
 
-# Example 2 | [Demo Link](https://clubpelicanbay.com/default.aspx?p=dynamicmodule&pageid=30&ssid=100053&vnf=1)
+# [Example 2 | Demo Link](https://clubpelicanbay.com/default.aspx?p=dynamicmodule&pageid=30&ssid=100053&vnf=1)
 ![collage2](https://github.com/clube-fed/essential-templates-2020/assets/117372265/2bc2eb95-155e-427f-813f-8417628549b2)
 
 **Required Scripts:**
@@ -163,7 +163,7 @@ $j(window).bind("load", function() {
 
 ***
 
-# Example 3 (Carousel Album Fixed Amount): [Demo Link](https://www.ironoaksaz.com/default.aspx?p=dynamicmodule&pageid=242&ssid=100340&vnf=1)
+# [Example 3 (Carousel Album Fixed Amount): Demo Link](https://www.ironoaksaz.com/default.aspx?p=dynamicmodule&pageid=242&ssid=100340&vnf=1)
 ![collage3](https://github.com/clube-fed/essential-templates-2020/assets/117372265/ce3650ce-7fc1-4d1b-a3b9-68adbee3ae68)
 
 This is an example of a Carousel Album using a fixed amount of images (16 in this case) to achieve a offset look.
@@ -247,7 +247,7 @@ if($j('.image-collage .grid-item')[0]){
 
 ***
 
-# Example 4 ( Carousel Album Variable Amount) | [Demo Link](https://www.ironoaksaz.com/default.aspx?p=dynamicmodule&pageid=243&ssid=100341&vnf=1)
+# [Example 4 ( Carousel Album Variable Amount) | Demo Link](https://www.ironoaksaz.com/default.aspx?p=dynamicmodule&pageid=243&ssid=100341&vnf=1)
 ![collage4](https://github.com/clube-fed/essential-templates-2020/assets/117372265/e7870513-c11f-4dad-bf94-b39b5e023202)
 
 So what happens when you have a bunch of different images that don't really fit together but the client wants them laid out on the page? Using an album and letting Masonry do the work is the easiest way I've found. 
