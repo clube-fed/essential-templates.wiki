@@ -19,7 +19,7 @@ Jump to:
 [Sitewide Object Plugins](https://github.com/clube-fed/essential-templates-2020/wiki/Sitewide-Object-Plugins) ,
 [Staff Directory View Plugin](https://github.com/clube-fed/essential-templates-2020/wiki/Staff---Directory-View-Plugin) , 
 [Style Guide](https://github.com/clube-fed/essential-templates-2020/wiki/Style-Guide) ,
-[Subnav](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav)
+[Subnav](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav), [Masonry Image Collage](https://github.com/clube-fed/essential-templates-2020/wiki/Masonry-Image-Collage-(Premier-&-Platinum))
 
 ***
 Here is the [Invision link](https://invis.io/W5UT2F23687) that is being passed around for sharing with clients.
