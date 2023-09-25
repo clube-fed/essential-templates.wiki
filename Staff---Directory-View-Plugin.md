@@ -62,6 +62,8 @@ Remember these styles are specific to the version one item in the image at the t
 @media (max-width: 576px) { .sitewrap:not(.essential) .card-deck.meet-the-team-1 { -webkit-box-orient: horizontal; -webkit-box-direction: normal; -ms-flex-direction: row; flex-direction: row; } }
 .sitewrap:not(.essential) .card-deck.meet-the-team-1 > h3 { -webkit-box-flex: 0; -ms-flex: 0 0 100%; flex: 0 0 100%; margin-bottom: 12px; text-align: center; }
 @media (min-width: 1200px) { .sitewrap:not(.essential) .card-deck.meet-the-team-1 > h3 { text-align: left; padding-left: 10px; } }
+.sitewrap:not(.essential) .card-deck.meet-the-team-1 .directoryViewWrapper,
+.sitewrap:not(.essential) .card-deck.meet-the-team-1 .RadAjaxPanel{ display: block; width: 100%; }
 .sitewrap:not(.essential) .card-deck.meet-the-team-1 .profileDisplay{ margin-bottom: 4px; border: none; -webkit-box-flex: 0; -ms-flex: 0 1 265px; flex: 0 1 265px; max-width: 265px; background: transparent; margin-left: 10px; margin-right: 10px; }
 .sitewrap:not(.essential) .card-deck.meet-the-team-1 .card-link-wrap { position: relative; text-decoration: none; display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; -ms-flex-direction: column; flex-direction: column; -ms-flex-preferred-size: 100%; flex-basis: 100%; }
 .sitewrap:not(.essential) .card-deck.meet-the-team-1 .card-bg-img { background-size: cover; background-repeat: no-repeat; background-position: center center; background-color: #434a59; display: block; max-width: 100%; position: relative; }
@@ -146,6 +148,8 @@ Remember these styles are specific to the version two item in the image at the t
 .card-deck.meet-the-team-2 > .col-12 { margin-bottom: 5.4rem; }
 .card-deck.meet-the-team-2 > h3 { -webkit-box-flex: 0; -ms-flex: 0 0 100%; flex: 0 0 100%; margin-bottom: 12px; text-align: center; }
 @media (min-width: 1200px) { .card-deck.meet-the-team-2 > h3 { text-align: left; padding-left: 10px; } }
+.sitewrap:not(.essential) .card-deck.meet-the-team-2 .directoryViewWrapper,
+.sitewrap:not(.essential) .card-deck.meet-the-team-2 .RadAjaxPanel{ display: block; width: 100%; }
 .card-deck.meet-the-team-2 .profileDisplay{ margin-bottom: 50px; border: none; -webkit-box-flex: 0; -ms-flex: 0 1 383px; flex: 0 1 383px; max-width: 383px; background: transparent; margin-left: auto; margin-right: auto; padding: 0 15px; }
 .card-deck.meet-the-team-2 .card-link-wrap { position: relative; text-decoration: none; display: -webkit-box; display: -ms-flexbox; display: flex; -ms-flex-wrap: wrap; flex-wrap: wrap; }
 .card-deck.meet-the-team-2 .card-bg-img { margin-right: 12px; min-height: 10.4rem; }
