@@ -1,6 +1,6 @@
 Based off the Directory View plugin, this setup lets the client handle all staff changes inside the Directory on site instead of using Minipages, which should save the hassle of needing to tweak things twice. Only exception is that bigger bio items can't be applied to this view and would need to be added separately via something akin to a Modal Popup or something similar.
 
-Demo Page [here](https://www.ceclients.com/sites/TheRogerHodgeClub/default.aspx?p=dynamicmodule&pageid=121&ssid=100106&vnf=1).
+Demo Page [here](https://demo.grandkeyclub.com/default.aspx?p=DynamicModule&pageid=408424&ssid=).
 
 Demo Image:
 
