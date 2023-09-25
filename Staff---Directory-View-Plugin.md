@@ -49,6 +49,14 @@ $j('.prepend-email').each(function(){
 ***Example Plugin Settings for the First Layout in the Image Above (Uses udef3):***
 ![Directory Plugin](https://www.ceclients.com/sites/TheRogerHodgeClub/images/dynamic/getImage.gif?ID=100033)
 
+### Page Wrapper
+```html
+<div class="meet-the-team-1">
+<h3>Meet Your Team</h3>
+DIRECTORY PLUGIN GOES HERE
+</div>
+```
+
 ### Styles
 Remember these styles are specific to the version one item in the image at the top. You can adjust all styles as needed on your end.
 
@@ -86,6 +94,18 @@ Remember these styles are specific to the version one item in the image at the t
 ## Version 2 In the Image
 ### Directory Plugin
 The Plugin settings themselves are the same the HTML changes as you can see below.
+
+### Page Wrapper
+```html
+<div class="meet-the-team-2">
+<div class="col-12 col-lg-9">
+<div>
+MINIPAGE HERE
+</div>
+DIRECTORY PLUGIN
+</div>
+</div>
+```
 
 ***Example Plugin Code for the Second Layout in the Image Above (Uses udef3):***
 ```html
