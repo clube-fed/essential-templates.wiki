@@ -6,7 +6,6 @@ Demo Image:
 
 ![Demo Image](https://www.ceclients.com/sites/TheRogerHodgeClub/images/dynamic/getImage.gif?ID=100032)
 
-
 ## Setup
 
 The initital setup for this requires a few things:
@@ -15,7 +14,7 @@ The initital setup for this requires a few things:
 * The Directory View is going to vary from site to site but you need to make sure at least one Custom Definition (IE: udef_Text3, udef_Text4, etc) is available in order to have an image display as the Profile Image pulled from the Directory View has a host of issues in the form of Sizing + Permissions being invalid for public view. 
 * Additionally, you will want to have a Static Group that a client can assign instead of pulling all Staff Members (Potentially multiple if they have different subsets IE: Golf, Tennis, Dining, etc.)
 
-### Scripts
+## Scripts
 
 This is needed to deal with the email, its why the wrapper for that section is an attr-email instead of just mailto: in an href. For some reason the plugin does not like mailto: being used so we need to add it in manually after the page is loaded.
 
@@ -25,9 +24,21 @@ $j('.prepend-email').each(function(){
 });
 ```
 
-### Directory Plugin
+**Example Plugin Settings for the First Layout in the Image Above (Uses udef3):**
+![Directory Plugin](https://www.ceclients.com/sites/TheRogerHodgeClub/images/dynamic/getImage.gif?ID=100033)
 
-***Example Plugin Code for the First Layout in the Image Above (Uses udef3):***
+***
+
+# Version 1
+## Page Wrapper
+```html
+<div class="meet-the-team-1">
+<h3>Meet Your Team</h3>
+DIRECTORY PLUGIN GOES HERE
+</div>
+```
+
+## Directory Plugin HTML
 ```html
 <div class="staff-card">
 <!-- Begin Card -->
@@ -46,20 +57,8 @@ $j('.prepend-email').each(function(){
 </div>
 ```
 
-***Example Plugin Settings for the First Layout in the Image Above (Uses udef3):***
-![Directory Plugin](https://www.ceclients.com/sites/TheRogerHodgeClub/images/dynamic/getImage.gif?ID=100033)
-
-### Page Wrapper
-```html
-<div class="meet-the-team-1">
-<h3>Meet Your Team</h3>
-DIRECTORY PLUGIN GOES HERE
-</div>
-```
-
-### Styles
+## Styles
 Remember these styles are specific to the version one item in the image at the top. You can adjust all styles as needed on your end.
-
 ```css
 .meet-the-team-1{ display: flex; flex-wrap: wrap; justify-content: center; margin: 0 auto; padding: 65px 60px 35px; }
 .meet-the-team-1 > h3{ flex: 0 0 100%; margin-bottom: 12px; text-align: center; }
@@ -90,12 +89,10 @@ Remember these styles are specific to the version one item in the image at the t
 }
 ```
 
+***
 
-## Version 2 In the Image
-### Directory Plugin
-The Plugin settings themselves are the same the HTML changes as you can see below.
-
-### Page Wrapper
+# Version 2
+## Page Wrapper
 ```html
 <div class="meet-the-team-2">
 <div class="col-12 col-lg-9">
@@ -107,7 +104,7 @@ DIRECTORY PLUGIN
 </div>
 ```
 
-***Example Plugin Code for the Second Layout in the Image Above (Uses udef3):***
+## Directory Plugin HTML
 ```html
 <div class="staff-card">
 <!-- Begin Card -->
@@ -130,7 +127,7 @@ DIRECTORY PLUGIN
 </div>
 ```
 
-### Styles
+## Styles
 Remember these styles are specific to the version two item in the image at the top. You can adjust all styles as needed on your end.
 
 ```css
