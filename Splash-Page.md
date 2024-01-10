@@ -49,7 +49,7 @@ Body Tag Bottom:
 2. Edit `splashpage.scss` file and comment/un-comment the appropriate imports (via `//`) based on the selected components in the design (designer should include this info in the handoff).
 3. Set up site folder in Amazon S3 sites directory, and create three subfolders for `css`, `js`, and `images` (probably best to use the images folder just for logos so we can relatively reference background image logos in the css).
 
-
+## Create Masterpage 
 ```html
 <div class="sitewrap splash-page">
 HEADER_DYNAMIC_SECTION_PLUGIN_HERE
