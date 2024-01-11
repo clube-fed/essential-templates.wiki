@@ -1,8 +1,6 @@
 ## Overview:
 ### Admin console setup
-The only thing to do in Admin Console is to fill in the following fields in Mobile Web and Other tabs.
-### Display Theme
-Do not create a display theme. Leave the dropdown on default.
+The only thing to do in Admin Console is to fill in the following fields in Mobile Web and Other tabs. Do not create a display theme; leave the dropdown on default.
 ### Mobile Web tab
 Append in `<head>` above scripts:
 ```
