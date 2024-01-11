@@ -1,15 +1,8 @@
-QUESTIONS:
-
-
-5. Confirm: We should NOT define a site theme stylesheet in admin console. This way when the full site is built, the FED can define one without worrying about affecting the splash page.
-
-
-
 ## Overview:
-
-
 ### Admin console setup
 The only thing to do in Admin Console is to fill in the following fields in Mobile Web and Other tabs.
+### Display Theme
+Do not create a display theme. Leave the dropdown on default.
 ### Mobile Web tab
 Append in `<head>` above scripts:
 ```
