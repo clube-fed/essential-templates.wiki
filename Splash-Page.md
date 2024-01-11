@@ -1,7 +1,6 @@
 QUESTIONS:
-1. Offering a favicon?
-3. Should client have access to edit splash page content? If so:
-3a. They will be able to use headings. What should we use for heading styles?
+
+
 5. Confirm: We should NOT define a site theme stylesheet in admin console. This way when the full site is built, the FED can define one without worrying about affecting the splash page.
 
 
@@ -14,7 +13,6 @@ The only thing to do in Admin Console is to fill in the following fields in Mobi
 ### Mobile Web tab
 Append in `<head>` above scripts:
 ```
-<!--[FAVICON HTML HERE]-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
@@ -42,7 +40,6 @@ Head Tag Top:
 ```
 Head Tag Bottom:
 ```
-<!--[FAVICON HTML HERE]-->
 <script src="https://static.clubessential.com/libs/bs4/js/bootstrap.min.js"></script>
 <script>$j('link[href*="_axisGlobal/global.css"]').before('<link rel="stylesheet" type="text/css" href="https://static.clubessential.com/libs/bs4/css/bootstrap.min.css"/>');</script>
 <link href="https://clubessential.s3.amazonaws.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/css/splashpage.css" rel="stylesheet" type="text/css">
@@ -66,3 +63,6 @@ FOOTER_DYNAMIC_SECTION_PLUGIN_HERE
 </div>
 
 ```
+
+## Favicon
+For now, we are not adding a favicon for splash pages by default, though it can be added if the client specifically requests it, of course. 
