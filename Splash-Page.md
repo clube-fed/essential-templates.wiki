@@ -2,7 +2,6 @@ QUESTIONS:
 1. Offering a favicon?
 3. Should client have access to edit splash page content? If so:
 3a. They will be able to use headings. What should we use for heading styles?
-4. Confirm: They will be able to provide us with two colors: 1) a color to be used for buttons and form field input text, and 2) a color to be used for form section headings and footer background.
 5. Confirm: We should NOT define a site theme stylesheet in admin console. This way when the full site is built, the FED can define one without worrying about affecting the splash page.
 
 
