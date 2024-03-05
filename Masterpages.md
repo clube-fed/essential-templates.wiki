@@ -4,6 +4,10 @@
 **Jump to:** [Public Home](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages#public-home) , [Public Content](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages#public-content) , [Private Home](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages#private-home) , [Private Content](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages#private-content) , [Modules](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages#modules) , [Member Login](https://github.com/clube-fed/essential-templates-2020/wiki/Masterpages#member-login)
 ***
 
+If the site is meant for ADA the script below in the object plugin will shift the skip-main to the proper position:
+```html
+$j('div.skip-main').insertBefore('body > form');
+```
 ### Public Home:
 
 ```html
