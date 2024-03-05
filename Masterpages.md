@@ -7,7 +7,7 @@
 ### Public Home:
 
 ```html
-<a href="#main" class="skip-main">Skip to main content</a>
+<div role="region" aria-label="Skip to main content" class="skip-main"><a href="#main" class="skip-main" tabindex="1">Skip to main content</a></div>
 <div class="sitewrap public home">
 PUBLIC_HEADER_DYNAMIC_SECTION_PLUGIN_HERE
 CONTENT_AREA_PLUGIN_HERE
@@ -19,7 +19,7 @@ SCRIPTS_DYNAMIC_SECTION_PLUGIN_HERE
 ### Public Content:
 
 ```html
-<a href="#main" class="skip-main">Skip to main content</a>
+<div role="region" aria-label="Skip to main content" class="skip-main"><a href="#main" class="skip-main" tabindex="1">Skip to main content</a></div>
 <div class="sitewrap public content">
 PUBLIC_HEADER_DYNAMIC_SECTION_PLUGIN_HERE
 CONTENT_AREA_PLUGIN_HERE
@@ -31,7 +31,7 @@ SCRIPTS_DYNAMIC_SECTION_PLUGIN_HERE
 ### Private Home:
 
 ```html
-<a href="#main" class="skip-main">Skip to main content</a>
+<div role="region" aria-label="Skip to main content" class="skip-main"><a href="#main" class="skip-main" tabindex="1">Skip to main content</a></div>
 <div class="sitewrap private home">
 PRIVATE_HEADER_DYNAMIC_SECTION_PLUGIN_HERE
 CONTENT_AREA_PLUGIN_HERE
@@ -43,7 +43,7 @@ SCRIPTS_DYNAMIC_SECTION_PLUGIN_HERE
 ### Private Content:
 
 ```html
-<a href="#main" class="skip-main">Skip to main content</a>
+<div role="region" aria-label="Skip to main content" class="skip-main"><a href="#main" class="skip-main" tabindex="1">Skip to main content</a></div>
 <div class="sitewrap private content">
 PRIVATE_HEADER_DYNAMIC_SECTION_PLUGIN_HERE
 CONTENT_AREA_PLUGIN_HERE
@@ -55,7 +55,7 @@ SCRIPTS_DYNAMIC_SECTION_PLUGIN_HERE
 ### Modules:
 
 ```html
-<a href="#main" class="skip-main">Skip to main content</a>
+<div role="region" aria-label="Skip to main content" class="skip-main"><a href="#main" class="skip-main" tabindex="1">Skip to main content</a></div>
 <div class="modulewrap private">
 PRIVATE_HEADER_DYNAMIC_SECTION_PLUGIN_HERE
 <div class="container" id="main">
