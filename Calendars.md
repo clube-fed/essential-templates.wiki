@@ -56,7 +56,7 @@ $j('.calendar.opt1 [id$="EventsWrapper"] > a').each(function(){
 ```html
 <div class="calendar opt2">
 <div class="priv-hm-title">Upcoming Events</div>
-<a class="view-all-link float-lg-right" href="FULLCALENDARURL">View Full Calendar</a>
+<a class="view-all-link float-md-right" href="FULLCALENDARURL">View Full Calendar</a>
 [CALENDAR PLUGIN HERE]
 </div>
 <!-- end calendar -->
