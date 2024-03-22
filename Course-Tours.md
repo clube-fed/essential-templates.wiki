@@ -81,7 +81,7 @@ Etiam ut lectus at augue sagittis sodales id eu metus. Etiam eu magna sollicitud
 *Version-specific HTML to place inside each tab's minipage:*
 ```html
 <div class="hole-wrap">
-<div class="hole-media-wrap">Insert image or video here:&nbsp;<img src="https://www.placehold.com/500x350"></div>
+<div class="hole-media-wrap">Insert image or video here:&nbsp;<img src="https://www.placehold.co/500x350"></div>
 <div class="hole-info-wrap">
 <div>
 <h2>Hole #1</h2>
