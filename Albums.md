@@ -78,6 +78,14 @@ $j('.thumbs-arrows-wrap').each(function () {
 var totalPagesText = $j(this).find('span[id^="totalImagesCount"]').text();
 $j(this).addClass("totalpages" + totalPagesText);
 });
+$j('.thumbs-album .carousel > div > img').each(function () {
+	var altAttr = $j(this).attr('alt');
+	if (typeof altAttr !== typeof undefined && altAttr !== false) {
+		// Element has alt attribute
+	} else {
+		$j(this).attr('alt', '');
+	}
+});
 ```
 
 *Image* - Plugin HTML Layout:
