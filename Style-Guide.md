@@ -19,7 +19,7 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
 <section class="reference-guide">
 <!-- Begin CSS Block -->
 <style>
-    .reference-guide{ width: 100%; max-width: 1200px; padding: 20px; margin: 0 auto; }
+    .reference-guide{ width: 100%; max-width: 1200px; padding: 20px 15px; margin: 0 auto; }
     .guide-section{ margin: 0 0 30px; }
     .guide-title{
     padding: 0 20px 20px; margin: 0 0 20px; border-bottom: 1px solid; clear: both;
