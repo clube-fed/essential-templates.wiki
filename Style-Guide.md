@@ -44,7 +44,7 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
     .example_image .img{width:100%;height:100%;position:absolute;top:0;left:0;-ms-filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=10);filter:alpha(opacity=10);-moz-opacity:.1;-khtml-opacity:.1;opacity:.1;background-repeat:no-repeat;background-size:cover;background-position:center center}
     .example_image .example_link{display:table-cell;vertical-align:middle;text-align:center;height:250px;width:500px}
     .example_image .example_link .example_size{font-size:30px;line-height:40px;letter-spacing:0}
-    .example_image .example_link span{display:block;margin:0 auto;padding:5px 20px;font-size:20px;line-height:20px;font-weight:100;letter-spacing:1px;color:#FFF;text-align:center;text-transform:uppercase}
+    .example_image .example_link span{display:block;margin:0 auto;padding:5px 20px;font-size:20px;line-height:20px;font-weight:400;letter-spacing:1px;color:#FFF;text-align:center;text-transform:uppercase}
     @media(max-width: 991px){
     .single-style > div:first-child{ width: 100%; border: none; }
     .single-style > div:last-child{ width: 100%; }
