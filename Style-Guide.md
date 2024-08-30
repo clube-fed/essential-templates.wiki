@@ -52,6 +52,7 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
     .guide-icons > div {display:flex;align-items:center;margin:0 auto;max-width:640px;padding:15px;}
     .guide-icons > div code {margin-left:3rem;}
     .guide-icons > div:nth-last-child(n+2) {    border-bottom: 1px solid #DDD;}
+    .guide-section.guide-accordion {max-width:970px;margin-left:auto;margin-right:auto;}
 </style>
 <!-- End CSS Block -->
 <!-- Image Block -->
