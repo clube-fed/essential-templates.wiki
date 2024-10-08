@@ -2,7 +2,7 @@
 
 
 **Jump to:** 
-|Quick Links 1|Quick Links 2|
+|[Quick Links 1](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-1)|[Quick Links 2](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-2)|
 | ------------- | ------------- |
 |[![Quick Links 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-1)|[![Quick Links 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-2)|
 ***
