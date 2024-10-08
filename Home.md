@@ -37,22 +37,17 @@ Components at a glance:
 | ------------- | ------------- |
 |[![Footer 1A](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-1a.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-1A)|[![Footer 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-3)|
 
-
 |[Basic Scrolling Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album)|[Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery)|[Album 1](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-1)|[Album 3](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-3)|
 | ------------- | ------------- | ------------- | ------------- |
 |[![Basic Scrolling Album](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-scrolling.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album)|[![Basic Thumbnails Gallery](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-thumbs.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery)|[![Album 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-1)|[![Album 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-3)
-
 
 |[Articles 1](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-1)|[Articles 2](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-2)|
 | ------------- | ------------- |
 |[![Articles v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-1)|[![Articles v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/articles-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Articles#articles-2)|
 
-
 |[Calendar 1](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-1)|[Calendar 2](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-2)|[Calendar 3](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-3)|
 | ------------- | ------------- | ------------- |
 |[![Calendar 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-1)|[![Calendar 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-2)|[![Calendar 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-3)|
-
-
 
 |[Cards 1](https://github.com/clube-fed/essential-templates-2020/wiki/Cards#cards-1)|[Cards 2](https://github.com/clube-fed/essential-templates-2020/wiki/Cards#cards-2)|[Cards 3](https://github.com/clube-fed/essential-templates-2020/wiki/Cards#cards-3)|[Cards 4](https://github.com/clube-fed/essential-templates-2020/wiki/Cards#cards-4)|
 | ------------- | ------------- | ------------- | ------------- |
@@ -62,15 +57,9 @@ Components at a glance:
 | ------------- | ------------- |
 |[![Subnav 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/subnav-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav#subnav-1)|[![Subnav 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/subnav-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Subnav#subnav-2)|
 
-|Quick Links 1|Quick Links 2|
+|[Quick Links 1](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-1)|[Quick Links 2](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-2)|
 | ------------- | ------------- |
 |[![Quick Links 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-1)|[![Quick Links 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-2)|
-
-
-
-
-
-
 
 
 |[Login 1](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-1)|[Login 2](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-2)|[Login 3](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-3)|
