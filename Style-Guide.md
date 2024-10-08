@@ -196,13 +196,19 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
 <section class="guide-title"><span>Button Group</span></section>
 <p>Create a table, add <code>table-button</code> or <code>table-button-secondary</code> class to the table.<br>
 Any link placed inside the table will be given the appropriate button style.</p>
-<table cellpadding="0" cellspacing="0" border="0" class="table-button" style="width: 100%;">
+<table cellpadding="0" cellspacing="0" border="0" class="table-button">
     <tbody>
         <tr>
-            <td><a href="#">Button One</a><a href="#">Button Two</a><a href="#">Button Three</a></td>
+            <td><a href="#">Button One</a></td>
+            <td><a href="#">Button Two</a></td>
+            <td><a href="#">Longer Titled Button Three</a></td>
         </tr>
     </tbody>
 </table>
+<div class="alert alert-secondary" role="alert">
+<p class="d-inline-block">Add <code>aligned-left</code> or <code>aligned-right</code> class to the table to align buttons left or right.</p>
+<p class="d-inline-block">Add <code>uniform-widths</code> class to the table to give buttons uniform widths.</p>
+</div>
 </div>
 </section>
 <!-- End Style Block -->
