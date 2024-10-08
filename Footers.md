@@ -2,7 +2,7 @@
 
 
 **Jump to:** 
-|Footer 1A|Footer 3|
+|[Footer 1A](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-1A)|[Footer 3](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-3)|
 | ------------- | ------------- |
 |[![Footer 1A](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-1a.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-1A)|[![Footer 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/footer-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Footers#footer-3)|
  
