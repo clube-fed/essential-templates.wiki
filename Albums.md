@@ -88,9 +88,21 @@ $j('.thumbs-album .carousel > div > img').each(function () {
 });
 ```
 
+*Events* - OnAfterCategoryChange:
+```html
+$j('#thumbs-arrows-wrap').removeClass();
+$j('#thumbs-arrows-wrap').each(function () {
+setTimeout(function () {
+        var totalPagesText = $j('#thumbs-arrows-wrap').find('span[id^="totalImagesCount"]').text();
+$j('#thumbs-arrows-wrap').addClass("thumbs-arrows-wrap totalpages" + totalPagesText);
+    }, 10);
+
+});
+```
+
 *Image* - Plugin HTML Layout:
 ```html
-##THUMBSTABLE##<div class="thumbs-arrows-wrap">
+##THUMBSTABLE##<div id="thumbs-arrows-wrap" class="thumbs-arrows-wrap">
 ##PREVIOUSIMAGE####CURRENTIMAGENUMBER## of ##TOTALIMAGESCOUNT####NEXTIMAGE##
 </div>
 ```
