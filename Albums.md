@@ -96,7 +96,6 @@ setTimeout(function () {
         var totalPagesText = $j('#thumbs-arrows-wrap').find('span[id^="totalImagesCount"]').text();
 $j('#thumbs-arrows-wrap').addClass("thumbs-arrows-wrap totalpages" + totalPagesText);
     }, 10);
-
 });
 ```
 
