@@ -35,6 +35,7 @@ No changes were made in the raw .scss file to get the output, it pulled all need
 Once you have the compiled css file you will either want to upload it to the farm under the three mobile folders (a_master/mobile/ -> css, css_Android, css_IOS, -> sites) or to the s3 and direct link in the head portion of the Mobile Web tab under Site Builders options. Recommendation is for the Farm and 3 mobile folders as that seems to be devs intended spot for them and the Head portions of the mobile tab have been altered several times but that may change.
 
 Example of FTP Folders:
+
 ![](https://static.clubessential.com/CEFED/_Axis-Website/Templates/screencap3.jpg)
 
 Once that is done you should need to confirm the styles. You will want to give it 15 minutes up to an hour depending on when the cycle last ran to push updates so all of the site servers. You can test via setAsMobileIOS=true in the browser on a page intended for the App, but confirming in the App itself will produce better results.
