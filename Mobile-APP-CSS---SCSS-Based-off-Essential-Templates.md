@@ -9,6 +9,8 @@ The generic version of the CSS or the pre-generated version of the mobile app CS
 - Generic Bootstrap Tables (.table, .table-striped)
 - Generic Bootstrap Wrappers (.container, .row, .justify-content-start center end, and col 1 through 12)
 
+## Generic App CSS (Clubessential Green Color Scheme)
+
 The Generic App CSS is meant to be used out of the gate and is on the Farm as generic-app.css. Changes to it will be posted directly to the Farm. You can make a modified version of it using the direct link stored on the S3 here:
 https://clubessential.s3.us-east-1.amazonaws.com/css/generic-app.css
 
@@ -17,6 +19,8 @@ Otherwise in order to use the generic app styles you will want to go the site in
 ![](https://static.clubessential.com/CEFED/_Axis-Website/Templates/screencap.jpg)
 
 You then want to save and reinitialize the site afterwards.
+
+## Custom / Site Specific Styles
 
 For site specific styles we want to do a few things. First make a copy of the SCSS available here:
 https://static.clubessential.com/CEFED/_Axis-Website/Templates/site-app.scss
