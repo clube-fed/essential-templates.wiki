@@ -1,6 +1,6 @@
 The generic version of the CSS or the pre-generated version of the mobile app CSS include the following elements:
-- Body Wrapping - Includes 20px of padding for injectContent. Defaults to 10px.
-- Image width set to 100%
+- Body Wrapping - Includes 20px of padding for injectContent. Defaults to font-size 10px so that REMs from the Desktop and Mobile versions can be consistent.
+- Image width set to 100% max to prevent content breaking.
 - Headings 1 through 6. 1 - 3 set to serif, 4 - 6 set to sans-serif. Colors set to #000
 - Paragraph, Unordered List, Ordered List, and wrapping for when Headings are nested.
 - Buttons and Table Buttons (Primary and Secondary) set to Clubessential Green by default with sans-serif font.
