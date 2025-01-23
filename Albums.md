@@ -5,7 +5,9 @@
 |[Basic Scrolling Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album)|[Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery)|[Album 1](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-1)|[Album 3](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-3)|
 | ------------- | ------------- | ------------- | ------------- |
 |[![Basic Scrolling Album](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-scrolling.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album)|[![Basic Thumbnails Gallery](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-basic-thumbs.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery)|[![Album 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-1)|[![Album 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/album-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-3)
-  
+
+Additional: [Video & Image Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#video-image---additional)
+
 Archived: [Album 2](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-2---archived) , [Album 4](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-4---archived) , [Album 5](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#album-5---archived)
 ***
 
@@ -417,3 +419,6 @@ aBeforeTransition(gallerySettings);
 ```
 
 [Example](https://www.summitparkclub.com/public-home-option5)
+Albums#video-image---additional)
+### Video & Image - Additional:
+![Video & Image](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album-5.jpg)
