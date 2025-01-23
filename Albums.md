@@ -604,94 +604,94 @@ $pub-home-banner-height-value: 850; // omit unit from value
 			background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7) 88%);
         }
     }
-	&.no-shadow{
-		.banner-image:after { display: none; }
+    &.no-shadow{
+      .banner-image:after { display: none; }
+    }
+    .public-home-banner-footer{
+	position: absolute;
+	bottom: 40px;
+	left: 100px;
+	max-width: calc(100% - 420px);
+	font-size: 1.6rem;
+	font-weight: 400;
+	line-height: 1.75;
+	color: #fff;
+	z-index: 2;
+	span{ margin-right: 45px; }
+	@media(max-width: 1500px){
+		left: 50px;
+		max-width: calc(100% - 370px);
+		span{ margin-right: 25px; }
 	}
-	.public-home-banner-footer{
-		position: absolute;
-		bottom: 40px;
-		left: 100px;
-		max-width: calc(100% - 420px);
-		font-size: 1.6rem;
-		font-weight: 400;
-		line-height: 1.75;
+	@media(max-width: 991px){
+		left: 0; right: 0;
+		max-width: 100%;
+		text-align: center;
+		span{ margin: 0; width: 100%; display: block; }
+	}
+	a{
 		color: #fff;
-		z-index: 2;
-		span{ margin-right: 45px; }
-		@media(max-width: 1500px){
-			left: 50px;
-			max-width: calc(100% - 370px);
-			span{ margin-right: 25px; }
-		}
-		@media(max-width: 991px){
-			left: 0; right: 0;
-			max-width: 100%;
-			text-align: center;
-			span{ margin: 0; width: 100%; display: block; }
-		}
-		a{
-			color: #fff;
-			&:hover, &:active, &:focus{
-				color: #eee;
-			}
+		&:hover, &:active, &:focus{
+			color: #eee;
 		}
 	}
-	.banner-bar{
-		position: absolute; z-index: 3;
-		bottom: 40px; right: 100px;
-		display: flex;
-		flex-wrap: wrap;
-		justify-content: space-between;
-		align-content: center;
-		align-items: center;
-		margin-top: 2rem;
-		@media(max-width: 1500px){
-			right: 50px;
+     }
+     .banner-bar{
+	position: absolute; z-index: 3;
+	bottom: 40px; right: 100px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-content: center;
+	align-items: center;
+	margin-top: 2rem;
+	@media(max-width: 1500px){
+		right: 50px;
+	}
+	@media(max-width: 991px){
+		bottom: 15px;
+		left: 0;
+		right: 0;
+		margin: 0 auto;
+		justify-content: center;
+	}
+        .mute{
+                display: none;
+                width: 30px;
+                margin-right: 20px;
+                font-size: 3rem;
+                color: #fff;
+                cursor: pointer;
+        }
+	a[class*="nextImg"], a[class*="prevImg"] {
+                text-align: center;
+                color: $white;
+                font-size: 0;
+                border-radius: 50%;
+                padding: 0 1.2rem;
+                text-decoration: none;
+                transition: background 0.3s ease-in-out;
+		&:first-child{ 
+			padding-left: 0; 
 		}
-		@media(max-width: 991px){
-			bottom: 15px;
-			left: 0;
-			right: 0;
-			margin: 0 auto;
-			justify-content: center;
+		&:last-child{
+			padding-right: 0; 
 		}
-                .mute{
-                  display: none;
-                  width: 30px;
-                  margin-right: 20px;
-                  font-size: 3rem;
-                  color: #fff;
-                  cursor: pointer;
-                }
-		a[class*="nextImg"], a[class*="prevImg"] {
-                  text-align: center;
-                  color: $white;
-                  font-size: 0;
-                  border-radius: 50%;
-                  padding: 0 1.2rem;
-                  text-decoration: none;
-                  transition: background 0.3s ease-in-out;
-			&:first-child{ 
-				padding-left: 0; 
+		.nc-icon-glyph{
+                        display: block;
+			font-size: 3rem;
+			height: 30px;
+			width: 30px;
+                        transition: all .3s ease-out;
+			@media(max-width: 991px){
+				height: 20px;
+				width: 20px;
+				font-size: 2rem;
 			}
-			&:last-child{
-				padding-right: 0; 
-			}
-			.nc-icon-glyph{
-                display: block;
-				font-size: 3rem;
-				height: 30px;
-				width: 30px;
-                transition: all .3s ease-out;
-				@media(max-width: 991px){
-					height: 20px;
-					width: 20px;
-					font-size: 2rem;
-				}
-            }
-            &:hover {
-				.nc-icon-glyph{ opacity: 0.7; }
-            }
+                 }
+                 &:hover {
+			.nc-icon-glyph{ opacity: 0.7; }
+                 }
         }
         a[class*="nextImg"] {
             right: 0;
