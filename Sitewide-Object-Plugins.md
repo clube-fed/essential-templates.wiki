@@ -1,7 +1,7 @@
 The following goes in the Sitewide Scripts dynamic section (typically the last dynamic section on each masterpage).
 
 ```html
-<div class="global-scripts minimized scriptA##ADMINLEVEL##" aria-hidden="true">
+<div class="global-scripts minimized scriptA##ADMINLEVEL##" aria-hidden="true" data-nosnippet>
 <div class="global-scripts-head">
 Site Scripts
 <div class="global-scripts-toggle">
