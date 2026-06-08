@@ -138,7 +138,7 @@ $j('header.opt4').each(function(){
     $j('a.log-link', this).prepend( "<span class='nc-icon-outline ui-1_lock'></span>" );
 });
 ```
-[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
+[Example](https://www.ceclients.com/sites/FED_2020_Essential_Sites/default.aspx?p=dynamicmodule&pageid=13&ssid=100056&vnf=1)
 ***
 ### Header 5: 
 ![Header v5](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/header-5.jpg)
